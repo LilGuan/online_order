@@ -58,7 +58,7 @@ function startMessage(baseUrl) { return onboardingCard({ ready: false, baseUrl }
 
 function readyMessage(liffUrl, baseUrl) { return onboardingCard({ ready: true, liffUrl, baseUrl }); }
 
-function createWebhookHandler({ secret, readCustomers, writeCustomers, upsertCustomerProfile, reply, liffUrl, baseUrl }) {
+function createWebhookHandler({ secret, readCustomers, writeCustomers, upsertCustomerProfile, reply, liffUrl, baseUrl, getProfile }) {
     return async (req, res) => {
         if (!secret) return res.status(503).json({ message: '尚未設定 LINE_MESSAGING_CHANNEL_SECRET' });
         if (!validSignature(req.body, req.headers['x-line-signature'], secret)) {
@@ -95,8 +95,17 @@ function createWebhookHandler({ secret, readCustomers, writeCustomers, upsertCus
                     ? [readyMessage(liffUrl, baseUrl)]
                     : !customer.lineStartedAt ? [startMessage(baseUrl)] : [];
                 if (messages.length && event.replyToken) await reply(event.replyToken, messages);
+                let displayName = '';
+                if (getProfile && (event.type === 'follow' || text === START_TEXT || !customer.displayName)) {
+                    try { displayName = String((await getProfile(userId))?.displayName || '').trim(); }
+                    catch (error) { console.warn('[LINE profile] Lookup failed:', error.response?.status || error.code || 'unknown'); }
+                }
                 const latestCustomers = readCustomers();
                 const latestCustomer = upsertCustomerProfile(latestCustomers, { lineUserId: userId });
+                if (displayName) {
+                    latestCustomer.displayName = displayName;
+                    if (!latestCustomer.name) latestCustomer.name = displayName;
+                }
                 if (event.webhookEventId) latestCustomer.lastOnboardingEventId = event.webhookEventId;
                 writeCustomers(latestCustomers);
             }

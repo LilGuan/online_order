@@ -1,563 +1,475 @@
 [
   {
+    "id": "39bdd3ee-c906-4af4-ac2f-003f6df9c11b",
+    "at": "2026-11-29T18:16:35.795Z",
+    "user": "admin",
+    "action": "settings.updated",
+    "target": "門店設定",
+    "detail": "開啟 LINE 訊息通知、調整營業時間"
+  },
+  {
+    "id": "9179a577-0a4f-4b16-abe9-0dee856cd77c",
+    "at": "2026-11-29T18:16:22.013Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#3",
+    "detail": "狀態改為 已完成"
+  },
+  {
+    "id": "8a8e0371-6dfa-43b8-9dc4-7a10c13c7302",
+    "at": "2026-11-29T18:16:20.940Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#2",
+    "detail": "狀態改為 已完成"
+  },
+  {
+    "id": "5529a190-d9e2-486c-bff9-638f0fabbff8",
+    "at": "2026-11-29T18:16:19.802Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 已完成"
+  },
+  {
+    "id": "e7f71902-f3ba-460f-a6f6-f2f274716fec",
+    "at": "2026-11-29T18:16:18.471Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 已完成"
+  },
+  {
+    "id": "1e247839-5a88-4379-9e8a-b6a92911b184",
+    "at": "2026-11-29T18:16:16.268Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 已完成"
+  },
+  {
+    "id": "d3df5816-5b37-4fe4-b48b-657d3995d896",
+    "at": "2026-11-29T18:16:14.001Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 已完成"
+  },
+  {
+    "id": "953a7685-e5a9-4081-a958-e8be25d60367",
+    "at": "2026-11-29T18:16:12.517Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 已完成"
+  },
+  {
+    "id": "889c6efb-6cc0-4727-9414-4e3aeeeb6cea",
+    "at": "2026-11-29T18:16:01.194Z",
+    "user": "admin",
+    "action": "settings.updated",
+    "target": "門店設定",
+    "detail": "關閉 LINE 訊息通知、調整營業時間"
+  },
+  {
+    "id": "f7b60bac-d484-4e81-b8fd-a3d08af6c611",
+    "at": "2026-11-29T10:42:26.275Z",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "target": "#3",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
+  },
+  {
+    "id": "db77d4fd-7752-4f19-b4ed-42eb2424e56d",
+    "at": "2026-11-29T10:42:20.912Z",
+    "user": "admin",
+    "action": "print.order",
+    "target": "#3",
+    "detail": "waiting_device：等待 Chrome 藍牙列印"
+  },
+  {
+    "id": "c47954ce-a22d-4e23-b1a5-c232eab29e35",
+    "at": "2026-11-29T10:42:20.900Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#3",
+    "detail": "狀態改為 製作中，已通知客人"
+  },
+  {
+    "id": "f2224b41-f624-4996-b595-e0ec2694ef8a",
+    "at": "2026-11-29T08:25:34.152Z",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "target": "#2",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
+  },
+  {
+    "id": "dec1a7bc-1cea-4ba7-aee2-40c63fe6c300",
+    "at": "2026-11-29T08:25:29.828Z",
+    "user": "admin",
+    "action": "print.order",
+    "target": "#2",
+    "detail": "waiting_device：等待 Chrome 藍牙列印"
+  },
+  {
+    "id": "f6e05205-6439-4431-94d2-b2e350a9a9e4",
+    "at": "2026-11-29T08:25:29.820Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#2",
+    "detail": "狀態改為 製作中，已通知客人"
+  },
+  {
+    "id": "badef510-eba2-45c9-a420-854b261b1b19",
+    "at": "2026-11-29T04:36:14.800Z",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "target": "#1",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
+  },
+  {
+    "id": "215d010c-0135-454b-9f41-77c51b6666b7",
+    "at": "2026-11-29T04:36:10.056Z",
+    "user": "admin",
+    "action": "print.order",
+    "target": "#1",
+    "detail": "waiting_device：等待 Chrome 藍牙列印"
+  },
+  {
+    "id": "1fcaeda5-12c6-4722-8a97-c0d7c9715484",
+    "at": "2026-11-29T04:36:10.043Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 製作中，已通知客人"
+  },
+  {
+    "id": "49b51fac-94e7-477a-a061-9ec59767c929",
+    "at": "2026-11-27T02:52:53.613Z",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "target": "#1",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
+  },
+  {
+    "id": "afba4217-2f26-4491-9536-3eaf582909c9",
+    "at": "2026-11-27T02:52:47.833Z",
+    "user": "admin",
+    "action": "print.order",
+    "target": "#1",
+    "detail": "waiting_device：等待 Chrome 藍牙列印"
+  },
+  {
+    "id": "deb635a7-b595-4b60-94d9-d353a990b926",
+    "at": "2026-11-27T02:52:47.823Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 製作中，已通知客人"
+  },
+  {
+    "id": "042f2238-432a-4263-b578-01d993c897a3",
+    "at": "2026-11-23T09:50:06.758Z",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "target": "#1",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
+  },
+  {
+    "id": "cee2893f-46ab-4eb3-94f7-f36b1913ba7a",
+    "at": "2026-11-23T09:50:01.558Z",
+    "user": "admin",
+    "action": "print.order",
+    "target": "#1",
+    "detail": "waiting_device：等待 Chrome 藍牙列印"
+  },
+  {
+    "id": "4a39f98f-b30f-4195-a614-e6ead7eb100a",
+    "at": "2026-11-23T09:50:01.484Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 製作中，已通知客人"
+  },
+  {
+    "id": "9f5ad02b-7504-4529-8ba2-82dcdd5719c3",
+    "at": "2026-11-22T09:47:41.864Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 已完成，已通知客人"
+  },
+  {
+    "id": "2360a664-7e4e-44e2-b8fc-0a18c24c56d1",
+    "at": "2026-11-22T09:33:36.144Z",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "target": "#1",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
+  },
+  {
+    "id": "0effbf36-9a0f-4be8-ba3c-b062eea5fb21",
+    "at": "2026-11-22T09:33:31.945Z",
+    "user": "admin",
+    "action": "print.order",
+    "target": "#1",
+    "detail": "waiting_device：等待 Chrome 藍牙列印"
+  },
+  {
+    "id": "d97b8b08-9be2-4509-8b0f-29d46c1b3787",
+    "at": "2026-11-22T09:33:31.932Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 製作中，已通知客人"
+  },
+  {
+    "id": "076ead7e-67fa-44b0-a3ce-55002969117e",
+    "at": "2026-11-18T03:41:04.976Z",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "target": "#1",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
+  },
+  {
+    "id": "ca75f506-9bf3-45ec-83b1-6562791c1c34",
+    "at": "2026-11-18T03:41:00.160Z",
+    "user": "admin",
+    "action": "print.order",
+    "target": "#1",
+    "detail": "waiting_device：等待 Chrome 藍牙列印"
+  },
+  {
+    "id": "c5e83ad9-4a49-4e21-9adb-557ae8baaca0",
+    "at": "2026-11-18T03:41:00.143Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 製作中，已通知客人"
+  },
+  {
+    "id": "ba22facb-8ac1-46e9-8a3d-f14550002829",
+    "at": "2026-11-15T10:07:20.976Z",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "target": "#1",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
+  },
+  {
+    "id": "10f71f98-d0ac-4083-aac4-d440968b051f",
+    "at": "2026-11-15T10:07:16.014Z",
+    "user": "admin",
+    "action": "print.order",
+    "target": "#1",
+    "detail": "waiting_device：等待 Chrome 藍牙列印"
+  },
+  {
+    "id": "c63f8207-96d7-466a-91b9-886614d847ed",
+    "at": "2026-11-15T10:07:16.004Z",
+    "user": "admin",
+    "action": "order.status_changed",
+    "target": "#1",
+    "detail": "狀態改為 製作中，已通知客人"
+  },
+  {
+    "at": "2026-11-10T11:09:44.891+00:00",
     "id": "cbf2c073-6455-4d86-8060-0ba055044fbf",
-    "at": "2026-11-10T11:09:44.891Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成，已通知客人"
+    "detail": "狀態改為 已完成，已通知客人",
+    "target": "#1"
   },
   {
-    "id": "2af8a249-582c-40d8-8fd9-5378adab641f",
-    "at": "2026-11-10T10:35:43.016Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#1",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "ddca4ba5-8c8b-4bf2-b291-0dc7ff6490ec",
-    "at": "2026-11-10T10:35:38.412Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#1",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-11-10T10:35:38.401+00:00",
     "id": "54b5d567-2161-47c8-ae25-b91ef7ecada4",
-    "at": "2026-11-10T10:35:38.401Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
   },
   {
+    "at": "2026-11-09T16:27:29.095+00:00",
     "id": "ea69f9fd-6dc1-4701-a646-d6f0a2fb678f",
-    "at": "2026-11-09T16:27:29.095Z",
     "user": "admin",
     "action": "settings.updated",
-    "target": "門店設定",
-    "detail": "開啟 LINE 訊息通知、調整營業時間"
+    "detail": "開啟 LINE 訊息通知、調整營業時間",
+    "target": "門店設定"
   },
   {
-    "id": "607f875c-9be9-488b-98d1-89c319679417",
-    "at": "2026-11-09T16:25:07.532Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成"
-  },
-  {
-    "id": "4642204b-04b0-4de4-9360-1ea07a189368",
-    "at": "2026-11-09T16:25:04.329Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成"
-  },
-  {
-    "id": "2145820f-557c-44d8-9b5f-737409f250a5",
-    "at": "2026-11-09T16:25:03.069Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成"
-  },
-  {
-    "id": "31621db7-62a9-4aaf-9f99-09f5b00e2e20",
-    "at": "2026-11-09T16:25:02.272Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成"
-  },
-  {
-    "id": "8ea3e120-ea2e-46b1-a571-78c4da9cfde2",
-    "at": "2026-11-09T16:25:01.595Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#2",
-    "detail": "狀態改為 已完成"
-  },
-  {
-    "id": "bf5f18d0-ed4b-4aa1-887c-09e6783dc926",
-    "at": "2026-11-09T16:25:00.506Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#3",
-    "detail": "狀態改為 已完成"
-  },
-  {
-    "id": "2b3b1451-fef8-435e-bfae-c838104c9c11",
-    "at": "2026-11-09T16:24:59.572Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成"
-  },
-  {
-    "id": "e4734ba2-c819-4d53-9ef4-be0409999fe8",
-    "at": "2026-11-09T16:24:59.008Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#2",
-    "detail": "狀態改為 已完成"
-  },
-  {
-    "id": "4042d31f-b22c-401c-ae5e-03e2c6d493d5",
-    "at": "2026-11-09T16:24:58.207Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成"
-  },
-  {
-    "id": "ba65a3f0-c512-4114-90c5-d31392f3ab5c",
-    "at": "2026-11-09T16:24:57.071Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#2",
-    "detail": "狀態改為 已完成"
-  },
-  {
+    "at": "2026-11-09T16:24:44.938+00:00",
     "id": "aaef1976-e482-4a08-aaef-e5c73f3f1ae5",
-    "at": "2026-11-09T16:24:44.938Z",
     "user": "admin",
     "action": "settings.updated",
-    "target": "門店設定",
-    "detail": "關閉 LINE 訊息通知、調整營業時間"
+    "detail": "關閉 LINE 訊息通知、調整營業時間",
+    "target": "門店設定"
   },
   {
+    "at": "2026-11-09T03:13:01.084+00:00",
     "id": "c4df8513-442b-4074-bdac-63a87ab927b6",
-    "at": "2026-11-09T03:13:01.084Z",
     "user": "admin",
     "action": "print.bluetooth",
-    "target": "#2",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#2"
   },
   {
-    "id": "56fb5ecf-b501-4d02-97af-0167053b7444",
-    "at": "2026-11-09T03:12:55.783Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#2",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
-    "id": "48a438ef-9cee-49b6-b0c9-1f6aa8a6f124",
-    "at": "2026-11-09T03:12:55.771Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#2",
-    "detail": "狀態改為 製作中，已通知客人"
-  },
-  {
-    "id": "32897da0-d002-4d76-8a93-8be70060f170",
-    "at": "2026-11-09T03:12:38.967Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#1",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "8685c17a-213b-456f-8b49-315cfe871667",
-    "at": "2026-11-09T03:12:34.303Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#1",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-11-09T03:12:34.282+00:00",
     "id": "c4ab0e92-b673-4102-b898-253463dffd90",
-    "at": "2026-11-09T03:12:34.282Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
   },
   {
-    "id": "4fdfcde1-23c1-423e-8f8f-7d593d4b776d",
-    "at": "2026-11-05T08:30:17.728Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#2",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "6df6ca00-5442-4d22-9d40-cf0db7ae94ab",
-    "at": "2026-11-05T08:30:13.052Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#2",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-11-05T08:30:13.027+00:00",
     "id": "a1079e8a-9c8a-4b55-bbf1-27656f2cec02",
-    "at": "2026-11-05T08:30:13.027Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#2",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#2"
   },
   {
-    "id": "0d5e6f10-5b66-4a19-9e96-3c6e12e9ba31",
-    "at": "2026-11-05T04:30:33.391Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#1",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "32ce93b4-05b0-416b-acbb-39ff34d8ba5c",
-    "at": "2026-11-05T04:30:28.698Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#1",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-11-05T04:30:28.683+00:00",
     "id": "6f7f03b4-80b0-45a4-b93d-913e1d66578e",
-    "at": "2026-11-05T04:30:28.683Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
   },
   {
-    "id": "92fa4558-5035-418b-884b-28a1a8740afb",
-    "at": "2026-11-04T10:25:35.646Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#3",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "a28a0bdd-ae35-456d-808c-3b7738ed965c",
-    "at": "2026-11-04T10:25:31.300Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#3",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-11-04T10:25:31.285+00:00",
     "id": "82a5d636-d634-4502-98da-f32226363ffb",
-    "at": "2026-11-04T10:25:31.285Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#3",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#3"
   },
   {
-    "id": "5ba980a0-d458-4287-b2ef-ddd0772c6e09",
-    "at": "2026-11-04T08:49:24.658Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#2",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "2264740a-981e-49e7-a0a3-8563b5ac9171",
-    "at": "2026-11-04T08:49:19.153Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#2",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-11-04T08:49:19.141+00:00",
     "id": "f1f4a86c-0b48-41ee-a2ca-ad9ee4e4e7a0",
-    "at": "2026-11-04T08:49:19.141Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#2",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#2"
   },
   {
-    "id": "a9cd67bc-1fc1-45b7-8a51-e1bc6031c1e9",
-    "at": "2026-11-04T04:14:08.092Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#1",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "e18927a6-6abe-499a-a514-ae602d6eec78",
-    "at": "2026-11-04T04:14:02.822Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#1",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-11-04T04:14:02.815+00:00",
     "id": "49fddcb4-3380-4063-b31f-915b0e279ab8",
-    "at": "2026-11-04T04:14:02.815Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
   },
   {
-    "id": "5e2f0511-da48-40b0-96a5-4b52be9c6338",
-    "at": "2026-11-02T08:46:43.910Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#1",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "7ed6a581-c35a-48af-bc15-501894904ced",
-    "at": "2026-11-02T08:46:39.128Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#1",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
-    "id": "a5d14727-432e-46af-b1d7-4bc60c48a981",
-    "at": "2026-11-02T08:46:39.117Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 製作中，已通知客人"
-  },
-  {
-    "id": "3c42d390-ff23-44a8-9557-aac41965f10c",
-    "at": "2026-11-02T08:34:11.136Z",
-    "user": "admin",
-    "action": "settings.updated",
-    "target": "門店設定",
-    "detail": "開啟 LINE 訊息通知、調整營業時間"
-  },
-  {
-    "id": "11501c88-83b1-4750-9824-f6b5069292fc",
-    "at": "2026-11-02T08:34:03.959Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成"
-  },
-  {
-    "id": "20bc758a-03db-4bd1-9516-a994f514401b",
-    "at": "2026-11-02T08:34:02.285Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成"
-  },
-  {
+    "at": "2026-11-02T08:34:00.726+00:00",
     "id": "1366c41b-73e6-41a4-9955-bd196d9cb42f",
-    "at": "2026-11-02T08:34:00.726Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成"
+    "detail": "狀態改為 已完成",
+    "target": "#1"
   },
   {
-    "id": "9ae16348-9bff-4fcb-a601-ac9109909395",
-    "at": "2026-11-02T08:33:59.137Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#2",
-    "detail": "狀態改為 已完成"
-  },
-  {
-    "id": "c673e75c-8804-4923-b1b3-76374b6a9347",
-    "at": "2026-11-02T08:33:57.904Z",
-    "user": "admin",
-    "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成"
-  },
-  {
+    "at": "2026-11-02T08:33:49.557+00:00",
     "id": "a2b8cef3-33eb-4b1f-85e1-d44480d5796e",
-    "at": "2026-11-02T08:33:49.557Z",
     "user": "admin",
     "action": "settings.updated",
-    "target": "門店設定",
-    "detail": "關閉 LINE 訊息通知、調整營業時間"
+    "detail": "關閉 LINE 訊息通知、調整營業時間",
+    "target": "門店設定"
   },
   {
+    "at": "2026-11-01T10:35:31.932+00:00",
     "id": "10bfe9ea-4528-46dc-b2a2-d7d1e86938ff",
-    "at": "2026-11-01T10:35:31.932Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#2",
-    "detail": "狀態改為 已完成，已通知客人"
+    "detail": "狀態改為 已完成，已通知客人",
+    "target": "#2"
   },
   {
-    "id": "480e3298-f08f-4922-817e-56a7f1b29fd4",
-    "at": "2026-11-01T10:12:25.843Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#2",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "0dc64610-c8f9-4120-aaab-7bd74a671c4c",
-    "at": "2026-11-01T10:12:21.216Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#2",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-11-01T10:12:21.209+00:00",
     "id": "e740bb9e-e17b-422a-8a99-8f703ac18c65",
-    "at": "2026-11-01T10:12:21.209Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#2",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#2"
   },
   {
-    "id": "d78f61e6-d892-4952-bd48-4d022958898d",
-    "at": "2026-11-01T09:08:51.993Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#1",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "6e254548-4b7e-4abc-804d-09b223d3e524",
-    "at": "2026-11-01T09:08:46.969Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#1",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-11-01T09:08:46.959+00:00",
     "id": "72fd26f1-bd12-485e-935b-bc5218dfb64a",
-    "at": "2026-11-01T09:08:46.959Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
   },
   {
+    "at": "2026-10-31T12:21:03.99+00:00",
     "id": "f338a2b7-c8f5-4646-acf8-b72dd3124773",
-    "at": "2026-10-31T12:21:03.990Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 已完成，已通知客人"
+    "detail": "狀態改為 已完成，已通知客人",
+    "target": "#1"
   },
   {
-    "id": "253a294f-a85d-4dbd-a936-c79061142793",
-    "at": "2026-10-31T10:59:35.687Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#2",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
+    "at": "2026-10-31T10:59:30.505+00:00",
     "id": "2a891690-ec08-4157-a34b-686d51a1b964",
-    "at": "2026-10-31T10:59:30.505Z",
     "user": "admin",
     "action": "print.reprint",
-    "target": "#2",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#2"
   },
   {
+    "at": "2026-10-31T10:54:54.715+00:00",
     "id": "db639680-4c27-41ed-948e-0cf8bfe68c10",
-    "at": "2026-10-31T10:54:54.715Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#2",
-    "detail": "狀態改為 已取消，已通知客人"
+    "detail": "狀態改為 已取消，已通知客人",
+    "target": "#2"
   },
   {
-    "id": "44736cd2-c009-421e-b636-67586aca5d92",
-    "at": "2026-10-31T03:34:05.187Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#1",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "b056b56d-9f51-4adb-88d0-c46dc282120c",
-    "at": "2026-10-31T03:34:00.093Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#1",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-10-31T03:34:00.084+00:00",
     "id": "f3303e83-33b5-4834-9a1f-b33ab7d2f00a",
-    "at": "2026-10-31T03:34:00.084Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
   },
   {
-    "id": "cfd69ede-cc69-4dd2-8477-684fcca2e0d1",
-    "at": "2026-10-30T08:48:27.245Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#1",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "09ecdae1-2817-4524-a8eb-27751a9f792b",
-    "at": "2026-10-30T08:48:22.904Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#1",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-10-30T08:48:22.895+00:00",
     "id": "8421ae46-1927-486c-8e8e-79bfa3fddb32",
-    "at": "2026-10-30T08:48:22.895Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
   },
   {
-    "id": "d7c748a2-cb31-4bcf-82c7-0b4cd207f85c",
-    "at": "2026-10-29T10:05:17.024Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#2",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "770dca27-02fd-407c-9b47-0a80fde9d9a9",
-    "at": "2026-10-29T10:05:12.168Z",
-    "user": "admin",
-    "action": "print.order",
-    "target": "#2",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
-  },
-  {
+    "at": "2026-10-29T10:05:12.126+00:00",
     "id": "b5e49882-ac87-4476-8281-14b599ccc3ea",
-    "at": "2026-10-29T10:05:12.126Z",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#2",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#2"
   },
   {
-    "id": "412a6077-9441-434c-bd34-3c9d57d59d61",
-    "at": "2026-10-29T09:47:58.610Z",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "target": "#1",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙"
-  },
-  {
-    "id": "3b43ba00-4c58-4d0e-8158-8922744f0347",
-    "at": "2026-10-29T09:47:52.804Z",
+    "at": "2026-11-10T10:35:38.412+00:00",
+    "id": "ddca4ba5-8c8b-4bf2-b291-0dc7ff6490ec",
     "user": "admin",
     "action": "print.order",
-    "target": "#1",
-    "detail": "waiting_device：等待 Chrome 藍牙列印"
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
   },
   {
-    "id": "39a00805-f404-4850-880e-ba62c6413d9a",
-    "at": "2026-10-29T09:47:52.794Z",
+    "at": "2026-11-02T08:46:39.117+00:00",
+    "id": "a5d14727-432e-46af-b1d7-4bc60c48a981",
     "user": "admin",
     "action": "order.status_changed",
-    "target": "#1",
-    "detail": "狀態改為 製作中，已通知客人"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-29T09:47:52.794+00:00",
+    "id": "39a00805-f404-4850-880e-ba62c6413d9a",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
   },
   {
     "at": "2026-10-27T09:33:44.108+00:00",
@@ -576,108 +488,12 @@
     "target": "#1"
   },
   {
-    "at": "2026-10-25T04:26:08.098+00:00",
-    "id": "570325a2-d75b-4101-b0d9-9a555cd1047e",
-    "user": "admin",
-    "action": "print.reprint",
-    "detail": "waiting_device：等待 Chrome 藍牙列印",
-    "target": "#1"
-  },
-  {
-    "at": "2026-10-25T04:25:44.492+00:00",
-    "id": "8718e1cb-c05c-4e7b-b6d6-c9715bf56796",
-    "user": "admin",
-    "action": "print.reprint",
-    "detail": "waiting_device：等待 Chrome 藍牙列印",
-    "target": "#1"
-  },
-  {
-    "at": "2026-10-25T04:22:36.161+00:00",
-    "id": "b670ebbb-fb69-4a60-a29c-749a4a02513b",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已取消，已通知客人",
-    "target": "#1"
-  },
-  {
-    "at": "2026-10-22T16:45:54.2+00:00",
-    "id": "233a788d-7687-4c2b-abf7-817ac5eedd59",
-    "user": "admin",
-    "action": "stock.updated",
-    "detail": "取消每日限量",
-    "target": "鹹豬肉"
-  },
-  {
-    "at": "2026-10-22T16:45:36.15+00:00",
-    "id": "d3f987b2-fe52-4e12-8940-64100c552a61",
-    "user": "admin",
-    "action": "stock.updated",
-    "detail": "重設當日已售數量",
-    "target": "鹹豬肉"
-  },
-  {
-    "at": "2026-10-22T07:13:38.333+00:00",
-    "id": "88f22f09-e37d-42e3-9dcb-b5afe6f91e0a",
-    "user": "admin",
-    "action": "order.test_created",
-    "detail": "推播對象：全部裝置",
-    "target": "#T1"
-  },
-  {
-    "at": "2026-10-22T07:13:35.596+00:00",
-    "id": "18f63f4d-f85f-4862-83cd-e945059424ca",
-    "user": "admin",
-    "action": "order.test_cleared",
-    "detail": "清除 3 張測試訂單",
-    "target": "測試訂單"
-  },
-  {
-    "at": "2026-10-21T04:45:02.889+00:00",
-    "id": "8241cfec-641e-45b7-98f9-94be49c10b4e",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已完成，已通知客人",
-    "target": "#1"
-  },
-  {
-    "at": "2026-10-21T03:07:11.292+00:00",
-    "id": "238040d8-56c5-41e4-8438-b362cb0e2c1d",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中，已通知客人",
-    "target": "#1"
-  },
-  {
-    "at": "2026-10-25T04:26:08.744+00:00",
-    "id": "bd1ed132-dc4c-466b-b2e9-e7ec26c8f43f",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "detail": "failed：請先連接藍牙印表機並選擇列印通道",
-    "target": "#1"
-  },
-  {
-    "at": "2026-10-18T09:32:23.047+00:00",
-    "id": "d768be4a-d823-43b9-8cdc-75090e798aed",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已完成，已通知客人",
-    "target": "#1"
-  },
-  {
     "at": "2026-10-18T09:28:48.587+00:00",
     "id": "742c6017-c40b-4c77-8ea1-412abf547ed8",
     "user": "admin",
     "action": "order.status_changed",
     "detail": "狀態改為 製作中，已通知客人",
     "target": "#1"
-  },
-  {
-    "at": "2026-10-18T02:58:52.893+00:00",
-    "id": "afde81e1-8a0b-4916-8900-0a45c2ef8b05",
-    "user": "admin",
-    "action": "settings.updated",
-    "detail": "調整營業時間",
-    "target": "門店設定"
   },
   {
     "at": "2026-10-17T03:47:22.636+00:00",
@@ -712,20 +528,20 @@
     "target": "#2"
   },
   {
-    "at": "2026-10-16T14:13:57.341+00:00",
-    "id": "b7ae34fc-adab-4b07-b995-fae634ded674",
-    "user": "admin",
-    "action": "print.reprint",
-    "detail": "waiting_device：等待 Chrome 藍牙列印",
-    "target": "#2"
-  },
-  {
     "at": "2026-10-16T14:08:30.813+00:00",
     "id": "1a59147c-1111-4a60-a984-8fd71b56af79",
     "user": "admin",
     "action": "order.status_changed",
     "detail": "狀態改為 製作中，已通知客人",
     "target": "#2"
+  },
+  {
+    "at": "2026-11-02T08:46:43.91+00:00",
+    "id": "5e2f0511-da48-40b0-96a5-4b52be9c6338",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#1"
   },
   {
     "at": "2026-10-16T14:07:06.113+00:00",
@@ -808,6 +624,22 @@
     "target": "門店設定"
   },
   {
+    "at": "2026-11-02T08:46:39.128+00:00",
+    "id": "7ed6a581-c35a-48af-bc15-501894904ced",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-18T09:32:23.047+00:00",
+    "id": "d768be4a-d823-43b9-8cdc-75090e798aed",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成，已通知客人",
+    "target": "#1"
+  },
+  {
     "at": "2026-10-14T15:13:31.016+00:00",
     "id": "e9e1a893-5ce0-465a-a9e3-137b9d577795",
     "user": "admin",
@@ -864,14 +696,6 @@
     "target": "#2"
   },
   {
-    "at": "2026-10-12T09:21:03.526+00:00",
-    "id": "3e88366a-d4c0-42ba-9dbc-8df6c0942ebe",
-    "user": "admin",
-    "action": "print.reprint",
-    "detail": "waiting_device：等待 Chrome 藍牙列印",
-    "target": "#2"
-  },
-  {
     "at": "2026-10-07T14:39:44.535+00:00",
     "id": "f06e5cf8-54dd-4d74-a0bc-e51489e12b35",
     "user": "admin",
@@ -894,14 +718,6 @@
     "action": "order.test_created",
     "detail": "推播對象：1 台指定裝置",
     "target": "#T1"
-  },
-  {
-    "at": "2026-10-17T03:47:26.851+00:00",
-    "id": "18136c11-22b5-4364-a4ef-4178805ad86e",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
-    "target": "#1"
   },
   {
     "at": "2026-09-16T16:18:35.851+00:00",
@@ -934,14 +750,6 @@
     "action": "order.status_changed",
     "detail": "狀態改為 已取消",
     "target": "#1"
-  },
-  {
-    "at": "2026-09-14T10:00:55.389+00:00",
-    "id": "ac64527a-7207-4bed-ac96-251fb5057cc0",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中，已通知客人",
-    "target": "#3"
   },
   {
     "at": "2026-09-14T06:38:34.86+00:00",
@@ -990,14 +798,6 @@
     "action": "stock.updated",
     "detail": "標示為賣完",
     "target": "鹹豬肉"
-  },
-  {
-    "at": "2026-10-19T04:25:59.166+00:00",
-    "id": "ddc30c5c-bc16-4b99-b643-7e8ad25d9e96",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中，已通知客人",
-    "target": "#1"
   },
   {
     "at": "2026-09-04T04:19:50.505+00:00",
@@ -1080,20 +880,76 @@
     "target": "鹹豬肉"
   },
   {
-    "at": "2026-09-04T08:44:59.94+00:00",
-    "id": "4d964e55-51b5-4437-a4e9-dab86e72092b",
-    "user": "admin",
-    "action": "order.test_created",
-    "detail": "推播對象：1 台指定裝置",
-    "target": "#T17"
-  },
-  {
     "at": "2026-09-10T05:54:23.743+00:00",
     "id": "bb17f69b-756f-44b1-b09c-37cb5fab67f3",
     "user": "admin",
     "action": "menu.updated",
     "detail": "價格 $80 → $90",
     "target": "蛋炒飯"
+  },
+  {
+    "at": "2026-11-10T10:35:43.016+00:00",
+    "id": "2af8a249-582c-40d8-8fd9-5378adab641f",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#1"
+  },
+  {
+    "at": "2026-11-05T08:30:13.052+00:00",
+    "id": "6df6ca00-5442-4d22-9d40-cf0db7ae94ab",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#2"
+  },
+  {
+    "at": "2026-10-30T08:48:22.904+00:00",
+    "id": "09ecdae1-2817-4524-a8eb-27751a9f792b",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-25T04:25:44.492+00:00",
+    "id": "8718e1cb-c05c-4e7b-b6d6-c9715bf56796",
+    "user": "admin",
+    "action": "print.reprint",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-22T07:13:35.596+00:00",
+    "id": "18f63f4d-f85f-4862-83cd-e945059424ca",
+    "user": "admin",
+    "action": "order.test_cleared",
+    "detail": "清除 3 張測試訂單",
+    "target": "測試訂單"
+  },
+  {
+    "at": "2026-09-14T10:00:55.389+00:00",
+    "id": "ac64527a-7207-4bed-ac96-251fb5057cc0",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#3"
+  },
+  {
+    "at": "2026-10-19T04:25:59.166+00:00",
+    "id": "ddc30c5c-bc16-4b99-b643-7e8ad25d9e96",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-04T08:44:59.94+00:00",
+    "id": "4d964e55-51b5-4437-a4e9-dab86e72092b",
+    "user": "admin",
+    "action": "order.test_created",
+    "detail": "推播對象：1 台指定裝置",
+    "target": "#T17"
   },
   {
     "at": "2026-09-04T08:47:50.271+00:00",
@@ -1144,14 +1000,6 @@
     "target": "測試訂單"
   },
   {
-    "at": "2026-09-11T05:09:02.556+00:00",
-    "id": "22603adf-fb15-4cee-8e30-4feeeb4e547d",
-    "user": "admin",
-    "action": "print.order",
-    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
-    "target": "#2"
-  },
-  {
     "at": "2026-09-04T08:45:02.443+00:00",
     "id": "4998a5b4-2119-4e59-aaf9-b9ea0ce91eaa",
     "user": "admin",
@@ -1182,14 +1030,6 @@
     "action": "order.test_created",
     "detail": "推播對象：1 台指定裝置",
     "target": "#T1"
-  },
-  {
-    "at": "2026-09-11T10:09:53.306+00:00",
-    "id": "ad35eef1-f383-428a-bacc-1a569a8b530a",
-    "user": "admin",
-    "action": "stock.updated",
-    "detail": "取消每日限量",
-    "target": "蛋炒飯"
   },
   {
     "at": "2026-09-02T03:49:55.006+00:00",
@@ -1264,14 +1104,6 @@
     "target": "蛋炒飯"
   },
   {
-    "at": "2026-09-14T04:07:05.161+00:00",
-    "id": "b640491e-6165-4f95-b6dc-4349f3ed387e",
-    "user": "admin",
-    "action": "print.order",
-    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
-    "target": "#1"
-  },
-  {
     "at": "2026-09-11T05:53:37.426+00:00",
     "id": "d81fb32c-29b1-4f96-8368-6250388b4086",
     "user": "admin",
@@ -1326,22 +1158,6 @@
     "action": "order.status_changed",
     "detail": "狀態改為 已完成，已通知客人",
     "target": "#1"
-  },
-  {
-    "at": "2026-09-02T06:20:11.595+00:00",
-    "id": "ddfc74bd-347e-40c6-8334-34950da3a512",
-    "user": "admin",
-    "action": "stock.updated",
-    "detail": "重設當日已售數量",
-    "target": "蛋炒飯"
-  },
-  {
-    "at": "2026-09-07T17:23:52.681+00:00",
-    "id": "c83253d3-42ab-474c-9d35-d656a6d139e0",
-    "user": "admin",
-    "action": "order.test_created",
-    "detail": "推播對象：全部裝置",
-    "target": "#T1"
   },
   {
     "at": "2026-09-10T13:58:46.173+00:00",
@@ -1496,6 +1312,78 @@
     "target": "#1"
   },
   {
+    "at": "2026-11-09T03:12:34.303+00:00",
+    "id": "8685c17a-213b-456f-8b49-315cfe871667",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-11-02T08:34:03.959+00:00",
+    "id": "11501c88-83b1-4750-9824-f6b5069292fc",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-31T03:34:00.093+00:00",
+    "id": "b056b56d-9f51-4adb-88d0-c46dc282120c",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-29T10:05:12.168+00:00",
+    "id": "770dca27-02fd-407c-9b47-0a80fde9d9a9",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#2"
+  },
+  {
+    "at": "2026-10-29T09:47:52.804+00:00",
+    "id": "3b43ba00-4c58-4d0e-8158-8922744f0347",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-25T04:26:08.098+00:00",
+    "id": "570325a2-d75b-4101-b0d9-9a555cd1047e",
+    "user": "admin",
+    "action": "print.reprint",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-21T04:45:02.889+00:00",
+    "id": "8241cfec-641e-45b7-98f9-94be49c10b4e",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成，已通知客人",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-21T03:07:11.292+00:00",
+    "id": "238040d8-56c5-41e4-8438-b362cb0e2c1d",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-17T03:47:26.851+00:00",
+    "id": "18136c11-22b5-4364-a4ef-4178805ad86e",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#1"
+  },
+  {
     "at": "2026-09-16T16:08:49.305+00:00",
     "id": "c6920ccf-5de0-4604-b038-9be27f3bc8ef",
     "user": "admin",
@@ -1528,22 +1416,6 @@
     "target": "#2"
   },
   {
-    "at": "2026-09-14T06:12:20.7+00:00",
-    "id": "fcce65bd-9e86-4b80-868b-db2826f2999d",
-    "user": "admin",
-    "action": "settings.updated",
-    "detail": "調整營業時間、調整加購價格",
-    "target": "門店設定"
-  },
-  {
-    "at": "2026-09-11T09:40:03.982+00:00",
-    "id": "58549160-b473-46f8-a82f-a2aad28cd995",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已取消，已通知客人",
-    "target": "#4"
-  },
-  {
     "at": "2026-09-02T06:20:04.328+00:00",
     "id": "6fe3dc9f-b30c-449d-970b-594fbdca212c",
     "user": "admin",
@@ -1560,36 +1432,12 @@
     "target": "#T10"
   },
   {
-    "at": "2026-09-16T16:37:33.24+00:00",
-    "id": "ef50b9c4-132d-43dc-bc6d-385b8b0b55e5",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中，已通知客人",
-    "target": "#1"
-  },
-  {
     "at": "2026-09-04T08:26:50.977+00:00",
     "id": "17822755-93d7-4ec0-bafc-0a89635b4ed6",
     "user": "__qa_temp__",
     "action": "order.test_created",
     "detail": "推播對象：全部裝置",
     "target": "#T10"
-  },
-  {
-    "at": "2026-09-10T05:55:02.458+00:00",
-    "id": "d5f523f3-b8e4-43da-91a5-f9570f94ef12",
-    "user": "admin",
-    "action": "menu.updated",
-    "detail": "價格 $110 → $130",
-    "target": "蝦仁炒麵"
-  },
-  {
-    "at": "2026-09-04T04:19:45.298+00:00",
-    "id": "a2c13164-438d-4b33-aa1e-533c7667c35e",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中",
-    "target": "#1"
   },
   {
     "at": "2026-10-22T16:45:44.28+00:00",
@@ -1616,28 +1464,12 @@
     "target": "#2"
   },
   {
-    "at": "2026-09-08T02:34:26.416+00:00",
-    "id": "030f2774-8e40-4700-9b17-4e6ee4153f1e",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已完成",
-    "target": "#T2"
-  },
-  {
     "at": "2026-09-08T02:34:25.119+00:00",
     "id": "5ec3d478-4f98-42a4-acc0-0f73f4cfa9f8",
     "user": "admin",
     "action": "order.status_changed",
     "detail": "狀態改為 已完成",
     "target": "#T3"
-  },
-  {
-    "at": "2026-09-02T07:11:18.197+00:00",
-    "id": "191616a1-1d4c-446d-ba9d-7dd4cabdf86a",
-    "user": "admin",
-    "action": "menu.updated",
-    "detail": "價格 $80 → $0",
-    "target": "蛋炒飯"
   },
   {
     "at": "2026-09-02T04:23:46.763+00:00",
@@ -1648,28 +1480,12 @@
     "target": "#50EDE8"
   },
   {
-    "at": "2026-09-14T06:37:11.27+00:00",
-    "id": "d9e27546-2bf0-4f53-abcd-cc2683e0160b",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已取消",
-    "target": "#T1"
-  },
-  {
     "at": "2026-09-04T08:26:35.63+00:00",
     "id": "fa9e8e87-1c11-4f33-85a7-b7199698b6f7",
     "user": "__qa_temp__",
     "action": "order.status_changed",
     "detail": "狀態改為 已取消",
     "target": "#T9"
-  },
-  {
-    "at": "2026-09-02T03:40:37.067+00:00",
-    "id": "fc450cd1-e16d-4445-a518-8ef537a90e75",
-    "user": "admin",
-    "action": "stock.updated",
-    "detail": "恢復供應",
-    "target": "肉絲炒飯"
   },
   {
     "at": "2026-09-11T01:51:46.364+00:00",
@@ -1688,12 +1504,52 @@
     "target": "#1"
   },
   {
-    "at": "2026-09-02T04:24:00.634+00:00",
-    "id": "80da4078-5ef4-4b22-9590-121f4f44e81b",
+    "at": "2026-11-05T08:30:17.728+00:00",
+    "id": "4fdfcde1-23c1-423e-8f8f-7d593d4b776d",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#2"
+  },
+  {
+    "at": "2026-11-04T04:14:02.822+00:00",
+    "id": "e18927a6-6abe-499a-a514-ae602d6eec78",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-25T04:26:08.744+00:00",
+    "id": "bd1ed132-dc4c-466b-b2e9-e7ec26c8f43f",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "failed：請先連接藍牙印表機並選擇列印通道",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-14T04:07:05.161+00:00",
+    "id": "b640491e-6165-4f95-b6dc-4349f3ed387e",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-16T16:37:33.24+00:00",
+    "id": "ef50b9c4-132d-43dc-bc6d-385b8b0b55e5",
     "user": "admin",
     "action": "order.status_changed",
-    "detail": "狀態改為 已完成，已通知客人",
-    "target": "#50EDE8"
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-10T05:55:02.458+00:00",
+    "id": "d5f523f3-b8e4-43da-91a5-f9570f94ef12",
+    "user": "admin",
+    "action": "menu.updated",
+    "detail": "價格 $110 → $130",
+    "target": "蝦仁炒麵"
   },
   {
     "at": "2026-09-14T06:36:54.224+00:00",
@@ -1736,36 +1592,12 @@
     "target": "荷包蛋"
   },
   {
-    "at": "2026-09-02T06:20:32.092+00:00",
-    "id": "2b5e82d0-97b0-4695-8e18-ffe445d27c02",
-    "user": "admin",
-    "action": "stock.updated",
-    "detail": "標示為賣完",
-    "target": "荷包蛋"
-  },
-  {
     "at": "2026-09-11T02:30:13.711+00:00",
     "id": "d1b288c5-a733-4374-ae26-d283c712e2dc",
     "user": "admin",
     "action": "order.status_changed",
     "detail": "狀態改為 已完成",
     "target": "#2"
-  },
-  {
-    "at": "2026-09-04T07:23:09.751+00:00",
-    "id": "509fc1b0-2a22-4c6f-8a5a-5cc35bdd9961",
-    "user": "__qa_temp__",
-    "action": "order.test_cleared",
-    "detail": "清除 2 張測試訂單",
-    "target": "測試訂單"
-  },
-  {
-    "at": "2026-09-11T01:51:37.258+00:00",
-    "id": "b6bc2277-78a0-4213-a1dd-78d10d6bae1c",
-    "user": "admin",
-    "action": "settings.updated",
-    "detail": "調整營業時間",
-    "target": "門店設定"
   },
   {
     "at": "2026-09-04T07:13:52.219+00:00",
@@ -1808,14 +1640,6 @@
     "target": "#2"
   },
   {
-    "at": "2026-09-02T03:40:37.028+00:00",
-    "id": "48cdb1a8-9691-4eaa-85f9-d65ad2cfe71f",
-    "user": "admin",
-    "action": "menu.updated",
-    "detail": "價格 $88 → $80",
-    "target": "蛋炒飯"
-  },
-  {
     "at": "2026-09-02T03:34:03.852+00:00",
     "id": "b06b1123-41ea-47db-a8a9-5d1a7fee92f0",
     "user": "admin",
@@ -1856,12 +1680,68 @@
     "target": "#T21"
   },
   {
-    "at": "2026-09-02T07:09:11.247+00:00",
-    "id": "a6254909-8697-4932-8a0e-72f6bd347482",
+    "at": "2026-11-09T16:25:03.069+00:00",
+    "id": "2145820f-557c-44d8-9b5f-737409f250a5",
     "user": "admin",
-    "action": "push.subscribed",
-    "detail": "登記背景推播，目前共 1 台裝置",
-    "target": "測試裝置"
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#1"
+  },
+  {
+    "at": "2026-11-09T16:24:59.572+00:00",
+    "id": "2b3b1451-fef8-435e-bfae-c838104c9c11",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#1"
+  },
+  {
+    "at": "2026-11-04T10:25:31.3+00:00",
+    "id": "a28a0bdd-ae35-456d-808c-3b7738ed965c",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#3"
+  },
+  {
+    "at": "2026-11-01T10:12:21.216+00:00",
+    "id": "0dc64610-c8f9-4120-aaab-7bd74a671c4c",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#2"
+  },
+  {
+    "at": "2026-10-22T16:45:54.2+00:00",
+    "id": "233a788d-7687-4c2b-abf7-817ac5eedd59",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "取消每日限量",
+    "target": "鹹豬肉"
+  },
+  {
+    "at": "2026-10-22T16:45:36.15+00:00",
+    "id": "d3f987b2-fe52-4e12-8940-64100c552a61",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "重設當日已售數量",
+    "target": "鹹豬肉"
+  },
+  {
+    "at": "2026-10-12T09:21:03.526+00:00",
+    "id": "3e88366a-d4c0-42ba-9dbc-8df6c0942ebe",
+    "user": "admin",
+    "action": "print.reprint",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#2"
+  },
+  {
+    "at": "2026-09-11T10:09:53.306+00:00",
+    "id": "ad35eef1-f383-428a-bacc-1a569a8b530a",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "取消每日限量",
+    "target": "蛋炒飯"
   },
   {
     "at": "2026-09-14T03:14:45.016+00:00",
@@ -1880,14 +1760,6 @@
     "target": "Android"
   },
   {
-    "at": "2026-09-10T14:16:00.595+00:00",
-    "id": "4740538a-e27a-408f-b283-129b91177492",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中",
-    "target": "#2"
-  },
-  {
     "at": "2026-09-04T08:40:20.571+00:00",
     "id": "2d6cb6fc-7a06-4ecf-b61f-a0e3afbbdf6d",
     "user": "admin",
@@ -1896,28 +1768,44 @@
     "target": "#T14"
   },
   {
-    "at": "2026-09-09T02:12:52.861+00:00",
-    "id": "5793620f-8bd0-44e2-a437-fdae35e50f96",
+    "at": "2026-11-09T16:24:57.071+00:00",
+    "id": "ba65a3f0-c512-4114-90c5-d31392f3ab5c",
     "user": "admin",
-    "action": "menu.created",
-    "detail": "新增商品，售價 $99999",
-    "target": "派"
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#2"
   },
   {
-    "at": "2026-09-08T08:35:06.368+00:00",
-    "id": "81d5f481-5b31-41e6-8eda-dbdccf7fd5ad",
+    "at": "2026-09-02T06:20:11.595+00:00",
+    "id": "ddfc74bd-347e-40c6-8334-34950da3a512",
     "user": "admin",
-    "action": "print.reprint",
-    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
-    "target": "#T4"
+    "action": "stock.updated",
+    "detail": "重設當日已售數量",
+    "target": "蛋炒飯"
   },
   {
-    "at": "2026-10-14T15:16:21.591+00:00",
-    "id": "e74fbab4-e5b3-4493-83b2-319886815b1a",
+    "at": "2026-09-07T17:23:52.681+00:00",
+    "id": "c83253d3-42ab-474c-9d35-d656a6d139e0",
     "user": "admin",
-    "action": "print.order",
-    "detail": "waiting_device：等待 Chrome 藍牙列印",
-    "target": "#1"
+    "action": "order.test_created",
+    "detail": "推播對象：全部裝置",
+    "target": "#T1"
+  },
+  {
+    "at": "2026-09-14T06:12:20.7+00:00",
+    "id": "fcce65bd-9e86-4b80-868b-db2826f2999d",
+    "user": "admin",
+    "action": "settings.updated",
+    "detail": "調整營業時間、調整加購價格",
+    "target": "門店設定"
+  },
+  {
+    "at": "2026-09-11T09:40:03.982+00:00",
+    "id": "58549160-b473-46f8-a82f-a2aad28cd995",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已取消，已通知客人",
+    "target": "#4"
   },
   {
     "at": "2026-09-14T06:58:33.241+00:00",
@@ -1944,14 +1832,6 @@
     "target": "#1"
   },
   {
-    "at": "2026-09-11T09:39:07.705+00:00",
-    "id": "79cf442a-68d5-40d6-ba6e-1608332d91d8",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中，已通知客人",
-    "target": "#3"
-  },
-  {
     "at": "2026-09-07T17:26:50.059+00:00",
     "id": "498666c9-a90b-4cf3-ba2e-1cd210acd2cb",
     "user": "admin",
@@ -1968,14 +1848,6 @@
     "target": "Lilguan's iphone 15 pro max"
   },
   {
-    "at": "2026-09-04T08:45:07.51+00:00",
-    "id": "ab178689-79d1-4fb1-9a5b-f0590b1e3e0a",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已取消",
-    "target": "#T18"
-  },
-  {
     "at": "2026-10-16T09:08:47.738+00:00",
     "id": "2416f8bf-1ab2-4041-8c93-de3c60675a15",
     "user": "admin",
@@ -1984,12 +1856,20 @@
     "target": "#1"
   },
   {
-    "at": "2026-10-14T16:17:21.28+00:00",
-    "id": "ebf3e29e-e818-4cb3-bed8-b3088c6a51a1",
+    "at": "2026-11-04T08:49:19.153+00:00",
+    "id": "2264740a-981e-49e7-a0a3-8563b5ac9171",
     "user": "admin",
     "action": "print.order",
     "detail": "waiting_device：等待 Chrome 藍牙列印",
-    "target": "#3"
+    "target": "#2"
+  },
+  {
+    "at": "2026-10-22T07:13:38.333+00:00",
+    "id": "88f22f09-e37d-42e3-9dcb-b5afe6f91e0a",
+    "user": "admin",
+    "action": "order.test_created",
+    "detail": "推播對象：全部裝置",
+    "target": "#T1"
   },
   {
     "at": "2026-09-16T16:09:47.622+00:00",
@@ -2024,30 +1904,6 @@
     "target": "#T1"
   },
   {
-    "at": "2026-09-04T08:47:09.968+00:00",
-    "id": "1f3e3e92-3807-4514-9e94-11b1ebea900f",
-    "user": "__qa_temp__",
-    "action": "order.test_created",
-    "detail": "推播對象：全部裝置",
-    "target": "#T19"
-  },
-  {
-    "at": "2026-09-04T08:28:08.097+00:00",
-    "id": "228308b5-42dd-4a0d-99c4-13cdb28ad127",
-    "user": "__qa_temp__",
-    "action": "order.test_cleared",
-    "detail": "清除 4 張測試訂單",
-    "target": "測試訂單"
-  },
-  {
-    "at": "2026-09-10T05:54:07.714+00:00",
-    "id": "05199882-87b9-4277-929f-c3bac7861ca7",
-    "user": "admin",
-    "action": "menu.deleted",
-    "detail": "刪除商品，原售價 $99999",
-    "target": "派"
-  },
-  {
     "at": "2026-09-10T14:29:56.971+00:00",
     "id": "4c1e361f-1c77-48d6-8905-886fd6891670",
     "user": "admin",
@@ -2072,14 +1928,6 @@
     "target": "蝦仁炒麵"
   },
   {
-    "at": "2026-09-11T02:25:43.084+00:00",
-    "id": "2dccdbdf-bbc6-45f4-a04c-29b880ef493f",
-    "user": "admin",
-    "action": "settings.updated",
-    "detail": "開啟 LINE 訊息通知、調整營業時間",
-    "target": "門店設定"
-  },
-  {
     "at": "2026-10-07T14:37:35.624+00:00",
     "id": "721194ae-cd41-4b06-8779-d52f8a728f67",
     "user": "admin",
@@ -2096,20 +1944,28 @@
     "target": "蛋炒飯"
   },
   {
-    "at": "2026-09-08T03:26:00.976+00:00",
-    "id": "2734ec90-2d72-4a73-a466-c7706abe7af9",
-    "user": "admin",
-    "action": "print.order",
-    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
-    "target": "#T4"
-  },
-  {
-    "at": "2026-09-02T03:54:17.684+00:00",
-    "id": "cf66771e-72cd-4f18-926b-30e0ba9da90d",
+    "at": "2026-11-09T16:25:01.595+00:00",
+    "id": "8ea3e120-ea2e-46b1-a571-78c4da9cfde2",
     "user": "admin",
     "action": "order.status_changed",
-    "detail": "狀態改為 製作中",
-    "target": "#81E1AC"
+    "detail": "狀態改為 已完成",
+    "target": "#2"
+  },
+  {
+    "at": "2026-11-05T04:30:28.698+00:00",
+    "id": "32ce93b4-05b0-416b-acbb-39ff34d8ba5c",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-25T04:22:36.161+00:00",
+    "id": "b670ebbb-fb69-4a60-a29c-749a4a02513b",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已取消，已通知客人",
+    "target": "#1"
   },
   {
     "at": "2026-09-02T07:08:15.835+00:00",
@@ -2118,14 +1974,6 @@
     "action": "push.subscribed",
     "detail": "登記背景推播，目前共 1 台裝置",
     "target": "測試裝置"
-  },
-  {
-    "at": "2026-09-10T09:02:36.068+00:00",
-    "id": "4990e3ac-9aec-4c7d-8a4b-988bf9d708ac",
-    "user": "admin",
-    "action": "settings.updated",
-    "detail": "低消 $0 → $100、調整營業時間",
-    "target": "門店設定"
   },
   {
     "at": "2026-10-27T09:33:49.05+00:00",
@@ -2176,19 +2024,19 @@
     "target": "#2"
   },
   {
-    "at": "2026-09-09T03:54:02.16+00:00",
-    "id": "364f7c53-76d4-4341-b32b-bfc6ee4ae032",
+    "at": "2026-10-30T08:48:27.245+00:00",
+    "id": "cfd69ede-cc69-4dd2-8477-684fcca2e0d1",
     "user": "admin",
-    "action": "stock.updated",
-    "detail": "每日限量設為 20",
-    "target": "鹹豬肉"
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#1"
   },
   {
-    "at": "2026-10-17T03:45:50.111+00:00",
-    "id": "a63fd376-a5f4-4757-8527-4fe31ca50ad5",
+    "at": "2026-09-04T04:19:45.298+00:00",
+    "id": "a2c13164-438d-4b33-aa1e-533c7667c35e",
     "user": "admin",
-    "action": "print.order",
-    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中",
     "target": "#1"
   },
   {
@@ -2208,14 +2056,6 @@
     "target": "測試前台連結"
   },
   {
-    "at": "2026-09-02T03:43:14.387+00:00",
-    "id": "3cf9a59e-5717-49fa-aa44-024561ddaf2a",
-    "user": "admin",
-    "action": "settings.updated",
-    "detail": "調整加購價格",
-    "target": "門店設定"
-  },
-  {
     "at": "2026-09-02T06:20:26.732+00:00",
     "id": "86205338-731c-45ee-b0bf-c8dc8a711a46",
     "user": "admin",
@@ -2230,14 +2070,6 @@
     "action": "order.test_created",
     "detail": "推播對象：全部裝置",
     "target": "#T4"
-  },
-  {
-    "at": "2026-09-05T14:07:28.735+00:00",
-    "id": "dac36bb4-8e55-4aaf-80c2-b614ed849194",
-    "user": "admin",
-    "action": "order.test_created",
-    "detail": "推播對象：1 台指定裝置",
-    "target": "#T1"
   },
   {
     "at": "2026-09-04T07:55:54.955+00:00",
@@ -2360,140 +2192,12 @@
     "target": "#T3"
   },
   {
-    "at": "2026-09-10T05:55:23.004+00:00",
-    "id": "b326d0ed-2608-420a-a080-a0f3be3eed27",
-    "user": "admin",
-    "action": "menu.updated",
-    "detail": "價格 $130 → $140",
-    "target": "鹹豬肉蓋飯"
-  },
-  {
-    "at": "2026-10-16T14:15:08.919+00:00",
-    "id": "7b403761-8592-47ad-bc1f-c9ccbd630d3c",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
-    "target": "#2"
-  },
-  {
-    "at": "2026-10-12T09:11:28.329+00:00",
-    "id": "45b3d746-7af2-47da-b55c-e2c6329f83b9",
-    "user": "admin",
-    "action": "print.reprint",
-    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
-    "target": "#2"
-  },
-  {
-    "at": "2026-09-14T04:07:05.147+00:00",
-    "id": "81dd2ff0-b7ab-4e2c-837f-3eec74cb2a2e",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中，已通知客人",
-    "target": "#1"
-  },
-  {
-    "at": "2026-09-11T02:15:08.238+00:00",
-    "id": "199c3d29-24de-467b-ae22-e18ad0b0a030",
-    "user": "admin",
-    "action": "settings.updated",
-    "detail": "低消 $0 → $90、調整營業時間",
-    "target": "門店設定"
-  },
-  {
-    "at": "2026-09-04T08:30:59.909+00:00",
-    "id": "59a94103-3a68-4f7d-9033-69aaf5b29b3f",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已取消",
-    "target": "#T12"
-  },
-  {
-    "at": "2026-09-11T05:53:51.419+00:00",
-    "id": "c898a78d-dec5-4495-aea1-3d285d08adcc",
-    "user": "admin",
-    "action": "push.renamed",
-    "detail": "重新命名推播裝置",
-    "target": "Uber Android"
-  },
-  {
-    "at": "2026-09-02T03:22:44.763+00:00",
-    "id": "efb1630b-03ae-423d-8e23-68e95fc93ce7",
-    "user": "admin",
-    "action": "stock.updated",
-    "detail": "每日限量設為 2",
-    "target": "蛋炒飯"
-  },
-  {
-    "at": "2026-09-02T06:20:11.535+00:00",
-    "id": "c1e56c8e-0c5a-46af-b3f8-0ee8af9d9c2f",
-    "user": "admin",
-    "action": "stock.updated",
-    "detail": "每日限量設為 1",
-    "target": "蛋炒飯"
-  },
-  {
-    "at": "2026-10-19T04:25:59.196+00:00",
-    "id": "2653a973-0ee9-44d2-b9be-b1299638c55a",
-    "user": "admin",
-    "action": "print.order",
-    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
-    "target": "#1"
-  },
-  {
-    "at": "2026-09-10T14:32:04.92+00:00",
-    "id": "73f4daa3-d224-4868-a7cb-8aedab32e0a2",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中，已通知客人",
-    "target": "#4"
-  },
-  {
-    "at": "2026-09-04T08:45:05.383+00:00",
-    "id": "f75e4e2e-46c4-456f-b49f-3f6407692057",
-    "user": "admin",
-    "action": "order.test_created",
-    "detail": "推播對象：1 台指定裝置",
-    "target": "#T18"
-  },
-  {
-    "at": "2026-09-10T14:19:05.464+00:00",
-    "id": "4bdf9d13-156c-4a76-858f-afce295e6ab6",
-    "user": "admin",
-    "action": "settings.updated",
-    "detail": "低消 $100 → $0、調整營業時間",
-    "target": "門店設定"
-  },
-  {
-    "at": "2026-09-04T08:27:49.737+00:00",
-    "id": "635f5c72-2975-4e41-aeb2-418e75a661b3",
-    "user": "__qa_temp__",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已取消",
-    "target": "#T11"
-  },
-  {
-    "at": "2026-09-11T02:25:38.493+00:00",
-    "id": "60098751-368e-4fc4-9182-b4a0d7ab4bab",
-    "user": "admin",
-    "action": "settings.updated",
-    "detail": "關閉 LINE 訊息通知、調整營業時間",
-    "target": "門店設定"
-  },
-  {
     "at": "2026-09-14T06:12:48.051+00:00",
     "id": "f1d30401-f8b4-4f5c-90ce-d2dcbb9a19bc",
     "user": "admin",
     "action": "push.subscribed",
     "detail": "登記背景推播，目前共 4 台裝置",
     "target": "iPhone（主畫面）"
-  },
-  {
-    "at": "2026-09-04T04:23:53.229+00:00",
-    "id": "e55058f4-07db-40d9-9cf5-89540477e93c",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中",
-    "target": "#1"
   },
   {
     "at": "2026-09-04T07:13:47.369+00:00",
@@ -2576,19 +2280,139 @@
     "target": "#T2"
   },
   {
-    "at": "2026-09-08T02:34:16.245+00:00",
-    "id": "d83df8d7-b819-4440-bc88-a1624ce0d2a4",
+    "at": "2026-11-09T03:12:38.967+00:00",
+    "id": "32897da0-d002-4d76-8a93-8be70060f170",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#1"
+  },
+  {
+    "at": "2026-11-04T04:14:08.092+00:00",
+    "id": "a9cd67bc-1fc1-45b7-8a51-e1bc6031c1e9",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-02T04:24:00.634+00:00",
+    "id": "80da4078-5ef4-4b22-9590-121f4f44e81b",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成，已通知客人",
+    "target": "#50EDE8"
+  },
+  {
+    "at": "2026-09-02T03:40:37.028+00:00",
+    "id": "48cdb1a8-9691-4eaa-85f9-d65ad2cfe71f",
+    "user": "admin",
+    "action": "menu.updated",
+    "detail": "價格 $88 → $80",
+    "target": "蛋炒飯"
+  },
+  {
+    "at": "2026-09-02T07:09:11.247+00:00",
+    "id": "a6254909-8697-4932-8a0e-72f6bd347482",
+    "user": "admin",
+    "action": "push.subscribed",
+    "detail": "登記背景推播，目前共 1 台裝置",
+    "target": "測試裝置"
+  },
+  {
+    "at": "2026-09-10T14:16:00.595+00:00",
+    "id": "4740538a-e27a-408f-b283-129b91177492",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中",
+    "target": "#2"
+  },
+  {
+    "at": "2026-10-14T15:16:21.591+00:00",
+    "id": "e74fbab4-e5b3-4493-83b2-319886815b1a",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-04T08:45:07.51+00:00",
+    "id": "ab178689-79d1-4fb1-9a5b-f0590b1e3e0a",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已取消",
+    "target": "#T18"
+  },
+  {
+    "at": "2026-09-04T08:28:08.097+00:00",
+    "id": "228308b5-42dd-4a0d-99c4-13cdb28ad127",
+    "user": "__qa_temp__",
+    "action": "order.test_cleared",
+    "detail": "清除 4 張測試訂單",
+    "target": "測試訂單"
+  },
+  {
+    "at": "2026-09-11T02:25:43.084+00:00",
+    "id": "2dccdbdf-bbc6-45f4-a04c-29b880ef493f",
+    "user": "admin",
+    "action": "settings.updated",
+    "detail": "開啟 LINE 訊息通知、調整營業時間",
+    "target": "門店設定"
+  },
+  {
+    "at": "2026-11-09T16:25:00.506+00:00",
+    "id": "bf5f18d0-ed4b-4aa1-887c-09e6783dc926",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#3"
+  },
+  {
+    "at": "2026-11-01T09:08:46.969+00:00",
+    "id": "6e254548-4b7e-4abc-804d-09b223d3e524",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-11T05:09:02.556+00:00",
+    "id": "22603adf-fb15-4cee-8e30-4feeeb4e547d",
     "user": "admin",
     "action": "print.order",
     "detail": "failed：lp: 錯誤 - 沒有預設目標。",
-    "target": "#T3"
+    "target": "#2"
   },
   {
-    "at": "2026-09-02T03:40:37.049+00:00",
-    "id": "0dd095b0-8e7e-4f60-86c9-f9c038be9d35",
+    "at": "2026-09-08T08:35:06.368+00:00",
+    "id": "81d5f481-5b31-41e6-8eda-dbdccf7fd5ad",
+    "user": "admin",
+    "action": "print.reprint",
+    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
+    "target": "#T4"
+  },
+  {
+    "at": "2026-09-10T14:32:04.92+00:00",
+    "id": "73f4daa3-d224-4868-a7cb-8aedab32e0a2",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#4"
+  },
+  {
+    "at": "2026-09-04T08:45:05.383+00:00",
+    "id": "f75e4e2e-46c4-456f-b49f-3f6407692057",
+    "user": "admin",
+    "action": "order.test_created",
+    "detail": "推播對象：1 台指定裝置",
+    "target": "#T18"
+  },
+  {
+    "at": "2026-09-10T14:19:05.464+00:00",
+    "id": "4bdf9d13-156c-4a76-858f-afce295e6ab6",
     "user": "admin",
     "action": "settings.updated",
-    "detail": "調整加購價格",
+    "detail": "低消 $100 → $0、調整營業時間",
     "target": "門店設定"
   },
   {
@@ -2616,14 +2440,6 @@
     "target": "#2"
   },
   {
-    "at": "2026-09-02T07:11:39.585+00:00",
-    "id": "4d42708c-5e3f-49ea-8bab-020d478fd5fa",
-    "user": "admin",
-    "action": "menu.updated",
-    "detail": "價格 $0 → $800",
-    "target": "蛋炒飯"
-  },
-  {
     "at": "2026-09-04T07:55:51.894+00:00",
     "id": "ae18a9d4-fb6f-4f89-845f-e62cacb617f1",
     "user": "admin",
@@ -2632,28 +2448,60 @@
     "target": "#T6"
   },
   {
-    "at": "2026-09-04T07:07:20.489+00:00",
-    "id": "80d067f3-0389-40e0-a403-4bd3f42b5afd",
-    "user": "Chiu960111",
+    "at": "2026-11-09T16:24:58.207+00:00",
+    "id": "4042d31f-b22c-401c-ae5e-03e2c6d493d5",
+    "user": "admin",
     "action": "order.status_changed",
-    "detail": "狀態改為 製作中",
-    "target": "#2"
+    "detail": "狀態改為 已完成",
+    "target": "#1"
   },
   {
-    "at": "2026-09-02T06:21:48.612+00:00",
-    "id": "8bce3436-0651-488f-986a-f2cacb0564d5",
+    "at": "2026-10-14T16:17:21.28+00:00",
+    "id": "ebf3e29e-e818-4cb3-bed8-b3088c6a51a1",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#3"
+  },
+  {
+    "at": "2026-09-08T03:26:00.976+00:00",
+    "id": "2734ec90-2d72-4a73-a466-c7706abe7af9",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
+    "target": "#T4"
+  },
+  {
+    "at": "2026-10-17T03:45:50.111+00:00",
+    "id": "a63fd376-a5f4-4757-8527-4fe31ca50ad5",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-02T03:43:14.387+00:00",
+    "id": "3cf9a59e-5717-49fa-aa44-024561ddaf2a",
+    "user": "admin",
+    "action": "settings.updated",
+    "detail": "調整加購價格",
+    "target": "門店設定"
+  },
+  {
+    "at": "2026-09-10T05:55:23.004+00:00",
+    "id": "b326d0ed-2608-420a-a080-a0f3be3eed27",
     "user": "admin",
     "action": "menu.updated",
-    "detail": "狀態 hidden → available",
-    "target": "荷包蛋"
+    "detail": "價格 $130 → $140",
+    "target": "鹹豬肉蓋飯"
   },
   {
-    "at": "2026-09-04T08:42:35.743+00:00",
-    "id": "56b41e4d-f394-4d9a-8517-2d04fdedfad9",
+    "at": "2026-10-16T14:15:08.919+00:00",
+    "id": "7b403761-8592-47ad-bc1f-c9ccbd630d3c",
     "user": "admin",
-    "action": "order.test_created",
-    "detail": "推播對象：1 台指定裝置",
-    "target": "#T16"
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#2"
   },
   {
     "at": "2026-09-04T08:23:50.027+00:00",
@@ -2680,14 +2528,6 @@
     "target": "#1"
   },
   {
-    "at": "2026-09-04T07:15:51.564+00:00",
-    "id": "e31d643c-8b09-454f-a6b3-9702381fdc2d",
-    "user": "Chiu960111",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中",
-    "target": "#T2"
-  },
-  {
     "at": "2026-09-08T02:34:27.109+00:00",
     "id": "7f102694-dfb0-4815-9f0e-76bafce47211",
     "user": "admin",
@@ -2696,28 +2536,12 @@
     "target": "#T1"
   },
   {
-    "at": "2026-09-04T06:45:41.536+00:00",
-    "id": "724f6f7b-8c33-48e6-955f-c311008c4d22",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已完成",
-    "target": "#2"
-  },
-  {
     "at": "2026-10-12T12:50:11.25+00:00",
     "id": "580d3447-0b1d-48e3-baae-4f34a0dafe12",
     "user": "admin",
     "action": "print.bluetooth",
     "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
     "target": "#1"
-  },
-  {
-    "at": "2026-09-10T05:54:54.163+00:00",
-    "id": "a6fd1a8f-56c9-4c9f-aed8-6667f5ef949b",
-    "user": "admin",
-    "action": "menu.updated",
-    "detail": "價格 $110 → $130",
-    "target": "蝦仁炒飯"
   },
   {
     "at": "2026-09-04T08:26:01.92+00:00",
@@ -2752,22 +2576,6 @@
     "target": "#1"
   },
   {
-    "at": "2026-10-14T15:15:07.39+00:00",
-    "id": "5b60bfbf-ec0e-4a81-a76c-ad33242e2a11",
-    "user": "admin",
-    "action": "settings.updated",
-    "detail": "調整營業時間",
-    "target": "門店設定"
-  },
-  {
-    "at": "2026-09-14T10:17:30.826+00:00",
-    "id": "3ebc55b4-a95d-462e-a93e-6eeec382d164",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已完成，已通知客人",
-    "target": "#3"
-  },
-  {
     "at": "2026-10-07T14:37:42.064+00:00",
     "id": "595e2e29-da9d-4b80-9a7a-27508d8e7d47",
     "user": "admin",
@@ -2792,14 +2600,6 @@
     "target": "#T2"
   },
   {
-    "at": "2026-09-09T02:12:52.668+00:00",
-    "id": "fe9ce926-6160-4554-8ad4-a753bdd72826",
-    "user": "admin",
-    "action": "menu.image_uploaded",
-    "detail": "上傳菜單照片（100 KB）",
-    "target": "images/uploads/2026-09-09-361645ce.jpg"
-  },
-  {
     "at": "2026-09-10T14:34:28.187+00:00",
     "id": "6afbc9cc-1140-464c-82dc-3c7058bf1194",
     "user": "admin",
@@ -2816,12 +2616,68 @@
     "target": "#T8"
   },
   {
-    "at": "2026-09-11T02:06:35.114+00:00",
-    "id": "e6310a0f-9b7e-400b-8fcf-03b84e2272c3",
+    "at": "2026-10-29T09:47:58.61+00:00",
+    "id": "412a6077-9441-434c-bd34-3c9d57d59d61",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-02T03:40:37.067+00:00",
+    "id": "fc450cd1-e16d-4445-a518-8ef537a90e75",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "恢復供應",
+    "target": "肉絲炒飯"
+  },
+  {
+    "at": "2026-09-11T01:51:37.258+00:00",
+    "id": "b6bc2277-78a0-4213-a1dd-78d10d6bae1c",
+    "user": "admin",
+    "action": "settings.updated",
+    "detail": "調整營業時間",
+    "target": "門店設定"
+  },
+  {
+    "at": "2026-09-14T04:07:05.147+00:00",
+    "id": "81dd2ff0-b7ab-4e2c-837f-3eec74cb2a2e",
     "user": "admin",
     "action": "order.status_changed",
-    "detail": "狀態改為 已取消，已通知客人",
+    "detail": "狀態改為 製作中，已通知客人",
     "target": "#1"
+  },
+  {
+    "at": "2026-09-11T02:15:08.238+00:00",
+    "id": "199c3d29-24de-467b-ae22-e18ad0b0a030",
+    "user": "admin",
+    "action": "settings.updated",
+    "detail": "低消 $0 → $90、調整營業時間",
+    "target": "門店設定"
+  },
+  {
+    "at": "2026-09-04T04:23:53.229+00:00",
+    "id": "e55058f4-07db-40d9-9cf5-89540477e93c",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-02T03:40:37.049+00:00",
+    "id": "0dd095b0-8e7e-4f60-86c9-f9c038be9d35",
+    "user": "admin",
+    "action": "settings.updated",
+    "detail": "調整加購價格",
+    "target": "門店設定"
+  },
+  {
+    "at": "2026-09-04T07:15:51.564+00:00",
+    "id": "e31d643c-8b09-454f-a6b3-9702381fdc2d",
+    "user": "Chiu960111",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中",
+    "target": "#T2"
   },
   {
     "at": "2026-09-11T02:29:02.441+00:00",
@@ -2848,12 +2704,124 @@
     "target": "#T1"
   },
   {
-    "at": "2026-09-02T17:01:37.631+00:00",
-    "id": "015e4a61-b279-4e7b-a8ac-1c44966c6041",
+    "at": "2026-11-04T08:49:24.658+00:00",
+    "id": "5ba980a0-d458-4287-b2ef-ddd0772c6e09",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#2"
+  },
+  {
+    "at": "2026-11-01T10:12:25.843+00:00",
+    "id": "480e3298-f08f-4922-817e-56a7f1b29fd4",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#2"
+  },
+  {
+    "at": "2026-10-31T03:34:05.187+00:00",
+    "id": "44736cd2-c009-421e-b636-67586aca5d92",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-29T10:05:17.024+00:00",
+    "id": "d7c748a2-cb31-4bcf-82c7-0b4cd207f85c",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#2"
+  },
+  {
+    "at": "2026-09-14T06:37:11.27+00:00",
+    "id": "d9e27546-2bf0-4f53-abcd-cc2683e0160b",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已取消",
+    "target": "#T1"
+  },
+  {
+    "at": "2026-09-02T06:20:32.092+00:00",
+    "id": "2b5e82d0-97b0-4695-8e18-ffe445d27c02",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "標示為賣完",
+    "target": "荷包蛋"
+  },
+  {
+    "at": "2026-09-04T07:23:09.751+00:00",
+    "id": "509fc1b0-2a22-4c6f-8a5a-5cc35bdd9961",
+    "user": "__qa_temp__",
+    "action": "order.test_cleared",
+    "detail": "清除 2 張測試訂單",
+    "target": "測試訂單"
+  },
+  {
+    "at": "2026-09-11T09:39:07.705+00:00",
+    "id": "79cf442a-68d5-40d6-ba6e-1608332d91d8",
     "user": "admin",
     "action": "order.status_changed",
     "detail": "狀態改為 製作中，已通知客人",
-    "target": "#E4C40C"
+    "target": "#3"
+  },
+  {
+    "at": "2026-09-04T08:47:09.968+00:00",
+    "id": "1f3e3e92-3807-4514-9e94-11b1ebea900f",
+    "user": "__qa_temp__",
+    "action": "order.test_created",
+    "detail": "推播對象：全部裝置",
+    "target": "#T19"
+  },
+  {
+    "at": "2026-09-10T09:02:36.068+00:00",
+    "id": "4990e3ac-9aec-4c7d-8a4b-988bf9d708ac",
+    "user": "admin",
+    "action": "settings.updated",
+    "detail": "低消 $0 → $100、調整營業時間",
+    "target": "門店設定"
+  },
+  {
+    "at": "2026-09-02T06:20:11.535+00:00",
+    "id": "c1e56c8e-0c5a-46af-b3f8-0ee8af9d9c2f",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "每日限量設為 1",
+    "target": "蛋炒飯"
+  },
+  {
+    "at": "2026-10-19T04:25:59.196+00:00",
+    "id": "2653a973-0ee9-44d2-b9be-b1299638c55a",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-02T07:11:39.585+00:00",
+    "id": "4d42708c-5e3f-49ea-8bab-020d478fd5fa",
+    "user": "admin",
+    "action": "menu.updated",
+    "detail": "價格 $0 → $800",
+    "target": "蛋炒飯"
+  },
+  {
+    "at": "2026-09-10T05:54:54.163+00:00",
+    "id": "a6fd1a8f-56c9-4c9f-aed8-6667f5ef949b",
+    "user": "admin",
+    "action": "menu.updated",
+    "detail": "價格 $110 → $130",
+    "target": "蝦仁炒飯"
+  },
+  {
+    "at": "2026-09-09T02:12:52.668+00:00",
+    "id": "fe9ce926-6160-4554-8ad4-a753bdd72826",
+    "user": "admin",
+    "action": "menu.image_uploaded",
+    "detail": "上傳菜單照片（100 KB）",
+    "target": "images/uploads/2026-09-09-361645ce.jpg"
   },
   {
     "at": "2026-09-03T02:52:41.418+00:00",
@@ -2862,14 +2830,6 @@
     "action": "push.subscribed",
     "detail": "登記背景推播，目前共 2 台裝置",
     "target": "Android"
-  },
-  {
-    "at": "2026-09-04T06:46:05.285+00:00",
-    "id": "c18638bc-d544-4974-b5fc-32d580c09135",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已完成",
-    "target": "#1"
   },
   {
     "at": "2026-09-16T16:38:47.589+00:00",
@@ -2904,14 +2864,6 @@
     "target": "測試訂單"
   },
   {
-    "at": "2026-09-02T17:01:48.621+00:00",
-    "id": "80c7b534-1001-47fe-aa6f-56ac0b027bd4",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 已完成，已通知客人",
-    "target": "#E4C40C"
-  },
-  {
     "at": "2026-09-11T02:29:13.306+00:00",
     "id": "94c61fee-2b35-4285-85e4-309d6fffc5cf",
     "user": "admin",
@@ -2926,6 +2878,38 @@
     "action": "order.status_changed",
     "detail": "狀態改為 已取消",
     "target": "#T16"
+  },
+  {
+    "at": "2026-10-31T10:59:35.687+00:00",
+    "id": "253a294f-a85d-4dbd-a936-c79061142793",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#2"
+  },
+  {
+    "at": "2026-10-16T14:13:57.341+00:00",
+    "id": "b7ae34fc-adab-4b07-b995-fae634ded674",
+    "user": "admin",
+    "action": "print.reprint",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#2"
+  },
+  {
+    "at": "2026-09-02T07:11:18.197+00:00",
+    "id": "191616a1-1d4c-446d-ba9d-7dd4cabdf86a",
+    "user": "admin",
+    "action": "menu.updated",
+    "detail": "價格 $80 → $0",
+    "target": "蛋炒飯"
+  },
+  {
+    "at": "2026-09-08T02:34:16.245+00:00",
+    "id": "d83df8d7-b819-4440-bc88-a1624ce0d2a4",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
+    "target": "#T3"
   },
   {
     "at": "2026-09-04T07:15:25.041+00:00",
@@ -2976,12 +2960,36 @@
     "target": "#T1"
   },
   {
-    "at": "2026-09-04T07:15:39.143+00:00",
-    "id": "9dd79d7b-2470-4c2c-86c7-faf718f6b588",
+    "at": "2026-11-02T08:33:57.904+00:00",
+    "id": "c673e75c-8804-4923-b1b3-76374b6a9347",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-02T03:54:17.684+00:00",
+    "id": "cf66771e-72cd-4f18-926b-30e0ba9da90d",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中",
+    "target": "#81E1AC"
+  },
+  {
+    "at": "2026-09-04T08:27:49.737+00:00",
+    "id": "635f5c72-2975-4e41-aeb2-418e75a661b3",
     "user": "__qa_temp__",
     "action": "order.status_changed",
     "detail": "狀態改為 已取消",
-    "target": "#T1"
+    "target": "#T11"
+  },
+  {
+    "at": "2026-09-11T02:25:38.493+00:00",
+    "id": "60098751-368e-4fc4-9182-b4a0d7ab4bab",
+    "user": "admin",
+    "action": "settings.updated",
+    "detail": "關閉 LINE 訊息通知、調整營業時間",
+    "target": "門店設定"
   },
   {
     "at": "2026-09-14T06:14:28.111+00:00",
@@ -3000,28 +3008,12 @@
     "target": "#1"
   },
   {
-    "at": "2026-09-02T17:02:48.593+00:00",
-    "id": "7d410887-c16b-4704-b2b6-b2a1739ea78d",
-    "user": "admin",
-    "action": "stock.updated",
-    "detail": "標示為賣完",
-    "target": "蝦仁炒飯"
-  },
-  {
     "at": "2026-09-14T06:37:28.164+00:00",
     "id": "213369a6-37dc-419c-91a2-d7dc09ef56e9",
     "user": "admin",
     "action": "order.test_cleared",
     "detail": "清除 1 張測試訂單",
     "target": "測試訂單"
-  },
-  {
-    "at": "2026-09-04T10:41:32.196+00:00",
-    "id": "761986a4-f27d-434f-9946-2165729c621d",
-    "user": "admin",
-    "action": "order.test_created",
-    "detail": "推播對象：1 台指定裝置",
-    "target": "#T21"
   },
   {
     "at": "2026-09-10T13:57:14.724+00:00",
@@ -3032,28 +3024,12 @@
     "target": "#T1"
   },
   {
-    "at": "2026-09-14T06:19:51.343+00:00",
-    "id": "9c1d0dd3-e97f-47d9-9d7c-8143deab9221",
-    "user": "admin",
-    "action": "order.test_cleared",
-    "detail": "清除 3 張測試訂單",
-    "target": "測試訂單"
-  },
-  {
     "at": "2026-09-10T05:54:11.769+00:00",
     "id": "38e644f5-fb22-48e8-9bed-aa3967bdb995",
     "user": "admin",
     "action": "menu.deleted",
     "detail": "刪除商品，原售價 $15",
     "target": "荷包蛋"
-  },
-  {
-    "at": "2026-09-04T10:41:14.14+00:00",
-    "id": "c418980e-67ff-4054-934f-c7d4950ad003",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中",
-    "target": "#T20"
   },
   {
     "at": "2026-09-04T06:56:31.153+00:00",
@@ -3072,12 +3048,20 @@
     "target": "蛋炒飯"
   },
   {
-    "at": "2026-09-04T07:55:43.553+00:00",
-    "id": "11dd521f-00c4-4c0f-bf61-956c9068c299",
+    "at": "2026-11-01T09:08:51.993+00:00",
+    "id": "d78f61e6-d892-4952-bd48-4d022958898d",
     "user": "admin",
-    "action": "order.test_created",
-    "detail": "推播對象：1 台指定裝置",
-    "target": "#T5"
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-04T10:41:14.14+00:00",
+    "id": "c418980e-67ff-4054-934f-c7d4950ad003",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中",
+    "target": "#T20"
   },
   {
     "at": "2026-09-04T08:42:03.875+00:00",
@@ -3096,14 +3080,6 @@
     "target": "Andy 的 iPhone 15"
   },
   {
-    "at": "2026-09-14T06:52:28.497+00:00",
-    "id": "53e5559c-5b5f-41fd-9de9-ed539448a256",
-    "user": "admin",
-    "action": "menu.updated",
-    "detail": "狀態 available → hidden",
-    "target": "鹹豬肉"
-  },
-  {
     "at": "2026-10-16T14:08:35.913+00:00",
     "id": "bfdc5bfd-742f-4804-b22e-5e23094b6523",
     "user": "admin",
@@ -3118,14 +3094,6 @@
     "action": "order.status_changed",
     "detail": "狀態改為 已取消",
     "target": "#T1"
-  },
-  {
-    "at": "2026-10-07T14:35:31.778+00:00",
-    "id": "bce14595-8aad-4bbb-bea9-f869d6cea2ea",
-    "user": "admin",
-    "action": "push.subscribed",
-    "detail": "登記背景推播，目前共 4 台裝置",
-    "target": "電腦（主畫面）"
   },
   {
     "at": "2026-09-04T03:54:17.294+00:00",
@@ -3168,6 +3136,62 @@
     "target": "#588FE5"
   },
   {
+    "at": "2026-11-04T10:25:35.646+00:00",
+    "id": "92fa4558-5035-418b-884b-28a1a8740afb",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#3"
+  },
+  {
+    "at": "2026-09-10T05:54:07.714+00:00",
+    "id": "05199882-87b9-4277-929f-c3bac7861ca7",
+    "user": "admin",
+    "action": "menu.deleted",
+    "detail": "刪除商品，原售價 $99999",
+    "target": "派"
+  },
+  {
+    "at": "2026-09-05T14:07:28.735+00:00",
+    "id": "dac36bb4-8e55-4aaf-80c2-b614ed849194",
+    "user": "admin",
+    "action": "order.test_created",
+    "detail": "推播對象：1 台指定裝置",
+    "target": "#T1"
+  },
+  {
+    "at": "2026-09-11T05:53:51.419+00:00",
+    "id": "c898a78d-dec5-4495-aea1-3d285d08adcc",
+    "user": "admin",
+    "action": "push.renamed",
+    "detail": "重新命名推播裝置",
+    "target": "Uber Android"
+  },
+  {
+    "at": "2026-09-02T03:22:44.763+00:00",
+    "id": "efb1630b-03ae-423d-8e23-68e95fc93ce7",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "每日限量設為 2",
+    "target": "蛋炒飯"
+  },
+  {
+    "at": "2026-09-14T06:19:51.343+00:00",
+    "id": "9c1d0dd3-e97f-47d9-9d7c-8143deab9221",
+    "user": "admin",
+    "action": "order.test_cleared",
+    "detail": "清除 3 張測試訂單",
+    "target": "測試訂單"
+  },
+  {
+    "at": "2026-10-07T14:35:31.778+00:00",
+    "id": "bce14595-8aad-4bbb-bea9-f869d6cea2ea",
+    "user": "admin",
+    "action": "push.subscribed",
+    "detail": "登記背景推播，目前共 4 台裝置",
+    "target": "電腦（主畫面）"
+  },
+  {
     "at": "2026-09-10T05:54:46.252+00:00",
     "id": "bc85a74b-4794-479a-aafd-78d85a8af1b4",
     "user": "admin",
@@ -3182,14 +3206,6 @@
     "action": "order.test_created",
     "detail": "推播對象：全部裝置",
     "target": "#T8"
-  },
-  {
-    "at": "2026-09-04T04:24:07.044+00:00",
-    "id": "85e4e744-dd70-4195-984e-46aec1fec2b3",
-    "user": "admin",
-    "action": "order.status_changed",
-    "detail": "狀態改為 製作中",
-    "target": "#2"
   },
   {
     "at": "2026-09-04T06:47:32.346+00:00",
@@ -3208,12 +3224,76 @@
     "target": "#T4"
   },
   {
-    "at": "2026-09-02T17:04:04.032+00:00",
-    "id": "7e1b3cc2-3fdc-4cf0-8004-78db1ffe1bf8",
+    "at": "2026-11-09T03:12:55.771+00:00",
+    "id": "48a438ef-9cee-49b6-b0c9-1f6aa8a6f124",
     "user": "admin",
-    "action": "stock.updated",
-    "detail": "恢復供應",
-    "target": "蝦仁炒飯"
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#2"
+  },
+  {
+    "at": "2026-11-05T04:30:33.391+00:00",
+    "id": "0d5e6f10-5b66-4a19-9e96-3c6e12e9ba31",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "sent_to_device：單據已傳送至藍牙印表機，請確認出紙",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-12T09:11:28.329+00:00",
+    "id": "45b3d746-7af2-47da-b55c-e2c6329f83b9",
+    "user": "admin",
+    "action": "print.reprint",
+    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
+    "target": "#2"
+  },
+  {
+    "at": "2026-09-04T08:30:59.909+00:00",
+    "id": "59a94103-3a68-4f7d-9033-69aaf5b29b3f",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已取消",
+    "target": "#T12"
+  },
+  {
+    "at": "2026-09-04T08:42:35.743+00:00",
+    "id": "56b41e4d-f394-4d9a-8517-2d04fdedfad9",
+    "user": "admin",
+    "action": "order.test_created",
+    "detail": "推播對象：1 台指定裝置",
+    "target": "#T16"
+  },
+  {
+    "at": "2026-10-14T15:15:07.39+00:00",
+    "id": "5b60bfbf-ec0e-4a81-a76c-ad33242e2a11",
+    "user": "admin",
+    "action": "settings.updated",
+    "detail": "調整營業時間",
+    "target": "門店設定"
+  },
+  {
+    "at": "2026-09-14T10:17:30.826+00:00",
+    "id": "3ebc55b4-a95d-462e-a93e-6eeec382d164",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成，已通知客人",
+    "target": "#3"
+  },
+  {
+    "at": "2026-09-04T06:46:05.285+00:00",
+    "id": "c18638bc-d544-4974-b5fc-32d580c09135",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-02T17:01:48.621+00:00",
+    "id": "80c7b534-1001-47fe-aa6f-56ac0b027bd4",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成，已通知客人",
+    "target": "#E4C40C"
   },
   {
     "at": "2026-09-02T17:02:52.836+00:00",
@@ -3222,6 +3302,70 @@
     "action": "stock.updated",
     "detail": "標示為賣完",
     "target": "蝦仁米苔目"
+  },
+  {
+    "at": "2026-11-02T08:34:11.136+00:00",
+    "id": "3c42d390-ff23-44a8-9557-aac41965f10c",
+    "user": "admin",
+    "action": "settings.updated",
+    "detail": "開啟 LINE 訊息通知、調整營業時間",
+    "target": "門店設定"
+  },
+  {
+    "at": "2026-11-02T08:34:02.285+00:00",
+    "id": "20bc758a-03db-4bd1-9516-a994f514401b",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#1"
+  },
+  {
+    "at": "2026-11-02T08:33:59.137+00:00",
+    "id": "9ae16348-9bff-4fcb-a601-ac9109909395",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#2"
+  },
+  {
+    "at": "2026-10-18T02:58:52.893+00:00",
+    "id": "afde81e1-8a0b-4916-8900-0a45c2ef8b05",
+    "user": "admin",
+    "action": "settings.updated",
+    "detail": "調整營業時間",
+    "target": "門店設定"
+  },
+  {
+    "at": "2026-09-08T02:34:26.416+00:00",
+    "id": "030f2774-8e40-4700-9b17-4e6ee4153f1e",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#T2"
+  },
+  {
+    "at": "2026-09-04T10:41:32.196+00:00",
+    "id": "761986a4-f27d-434f-9946-2165729c621d",
+    "user": "admin",
+    "action": "order.test_created",
+    "detail": "推播對象：1 台指定裝置",
+    "target": "#T21"
+  },
+  {
+    "at": "2026-09-14T06:52:28.497+00:00",
+    "id": "53e5559c-5b5f-41fd-9de9-ed539448a256",
+    "user": "admin",
+    "action": "menu.updated",
+    "detail": "狀態 available → hidden",
+    "target": "鹹豬肉"
+  },
+  {
+    "at": "2026-09-04T04:24:07.044+00:00",
+    "id": "85e4e744-dd70-4195-984e-46aec1fec2b3",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中",
+    "target": "#2"
   },
   {
     "at": "2026-10-17T03:46:04.523+00:00",
@@ -3248,12 +3392,68 @@
     "target": "門店設定"
   },
   {
-    "at": "2026-09-04T08:31:27.694+00:00",
-    "id": "a46b1c5d-0e96-47d4-b3d7-3268b36ecc75",
+    "at": "2026-09-02T03:40:26.629+00:00",
+    "id": "ce00da0a-695f-4a0b-bbfe-6244fdecc7b2",
+    "user": "admin",
+    "action": "menu.updated",
+    "detail": "價格 $80 → $88",
+    "target": "蛋炒飯"
+  },
+  {
+    "at": "2026-11-09T16:24:59.008+00:00",
+    "id": "e4734ba2-c819-4d53-9ef4-be0409999fe8",
     "user": "admin",
     "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#2"
+  },
+  {
+    "at": "2026-09-04T06:45:41.536+00:00",
+    "id": "724f6f7b-8c33-48e6-955f-c311008c4d22",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#2"
+  },
+  {
+    "at": "2026-09-02T17:01:37.631+00:00",
+    "id": "015e4a61-b279-4e7b-a8ac-1c44966c6041",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中，已通知客人",
+    "target": "#E4C40C"
+  },
+  {
+    "at": "2026-09-04T07:15:39.143+00:00",
+    "id": "9dd79d7b-2470-4c2c-86c7-faf718f6b588",
+    "user": "__qa_temp__",
+    "action": "order.status_changed",
     "detail": "狀態改為 已取消",
-    "target": "#T13"
+    "target": "#T1"
+  },
+  {
+    "at": "2026-09-02T17:02:48.593+00:00",
+    "id": "7d410887-c16b-4704-b2b6-b2a1739ea78d",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "標示為賣完",
+    "target": "蝦仁炒飯"
+  },
+  {
+    "at": "2026-09-04T07:55:43.553+00:00",
+    "id": "11dd521f-00c4-4c0f-bf61-956c9068c299",
+    "user": "admin",
+    "action": "order.test_created",
+    "detail": "推播對象：1 台指定裝置",
+    "target": "#T5"
+  },
+  {
+    "at": "2026-09-02T17:04:04.032+00:00",
+    "id": "7e1b3cc2-3fdc-4cf0-8004-78db1ffe1bf8",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "恢復供應",
+    "target": "蝦仁炒飯"
   },
   {
     "at": "2026-09-04T07:15:39.351+00:00",
@@ -3280,6 +3480,14 @@
     "target": "#2"
   },
   {
+    "at": "2026-09-16T16:37:33.243+00:00",
+    "id": "03b8b136-27f1-4a1e-b32f-84a101837fe1",
+    "user": "admin",
+    "action": "print.order",
+    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
+    "target": "#1"
+  },
+  {
     "at": "2026-09-05T14:07:41.302+00:00",
     "id": "c5a53743-0481-4728-a4ba-1da2252424bc",
     "user": "admin",
@@ -3296,14 +3504,6 @@
     "target": "#T15"
   },
   {
-    "at": "2026-09-16T16:37:33.243+00:00",
-    "id": "03b8b136-27f1-4a1e-b32f-84a101837fe1",
-    "user": "admin",
-    "action": "print.order",
-    "detail": "failed：lp: 錯誤 - 沒有預設目標。",
-    "target": "#1"
-  },
-  {
     "at": "2026-09-04T10:40:27.092+00:00",
     "id": "fd0a6ade-c67f-477d-a9c4-1694511e857c",
     "user": "admin",
@@ -3318,14 +3518,6 @@
     "action": "user.updated",
     "detail": "更改密碼、顯示名稱改為 CEO",
     "target": "admin"
-  },
-  {
-    "at": "2026-09-02T03:30:35.213+00:00",
-    "id": "763945da-97eb-484b-812d-f4eecc32d2e7",
-    "user": "admin",
-    "action": "stock.updated",
-    "detail": "重設當日已售數量",
-    "target": "蛋炒飯"
   },
   {
     "at": "2026-09-16T16:37:59.759+00:00",
@@ -3376,12 +3568,20 @@
     "target": "#2"
   },
   {
-    "at": "2026-09-02T03:22:59.149+00:00",
-    "id": "63a95b29-ee23-4f40-8946-e94abe145384",
+    "at": "2026-11-09T03:12:55.783+00:00",
+    "id": "56fb5ecf-b501-4d02-97af-0167053b7444",
     "user": "admin",
-    "action": "stock.updated",
-    "detail": "取消每日限量、重設當日已售數量",
-    "target": "蛋炒飯"
+    "action": "print.order",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#2"
+  },
+  {
+    "at": "2026-09-04T08:31:27.694+00:00",
+    "id": "a46b1c5d-0e96-47d4-b3d7-3268b36ecc75",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已取消",
+    "target": "#T13"
   },
   {
     "at": "2026-09-02T03:22:59.037+00:00",
@@ -3398,22 +3598,6 @@
     "action": "stock.updated",
     "detail": "重設當日已售數量",
     "target": "蛋炒飯"
-  },
-  {
-    "at": "2026-10-25T04:25:48.774+00:00",
-    "id": "bab2c678-cd23-4bd6-a539-58d32031519d",
-    "user": "admin",
-    "action": "print.bluetooth",
-    "detail": "failed：請先連接藍牙印表機並選擇列印通道",
-    "target": "#1"
-  },
-  {
-    "at": "2026-10-25T04:25:48.016+00:00",
-    "id": "f7caf749-2143-47a5-acf4-c7ab31098dbc",
-    "user": "admin",
-    "action": "print.reprint",
-    "detail": "waiting_device：等待 Chrome 藍牙列印",
-    "target": "#1"
   },
   {
     "at": "2026-09-02T07:08:37.063+00:00",
@@ -3456,6 +3640,62 @@
     "target": "#1"
   },
   {
+    "at": "2026-11-09T16:25:02.272+00:00",
+    "id": "31621db7-62a9-4aaf-9f99-09f5b00e2e20",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-09T03:54:02.16+00:00",
+    "id": "364f7c53-76d4-4341-b32b-bfc6ee4ae032",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "每日限量設為 20",
+    "target": "鹹豬肉"
+  },
+  {
+    "at": "2026-09-11T02:06:35.114+00:00",
+    "id": "e6310a0f-9b7e-400b-8fcf-03b84e2272c3",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已取消，已通知客人",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-02T03:30:35.213+00:00",
+    "id": "763945da-97eb-484b-812d-f4eecc32d2e7",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "重設當日已售數量",
+    "target": "蛋炒飯"
+  },
+  {
+    "at": "2026-09-02T03:22:59.149+00:00",
+    "id": "63a95b29-ee23-4f40-8946-e94abe145384",
+    "user": "admin",
+    "action": "stock.updated",
+    "detail": "取消每日限量、重設當日已售數量",
+    "target": "蛋炒飯"
+  },
+  {
+    "at": "2026-10-25T04:25:48.774+00:00",
+    "id": "bab2c678-cd23-4bd6-a539-58d32031519d",
+    "user": "admin",
+    "action": "print.bluetooth",
+    "detail": "failed：請先連接藍牙印表機並選擇列印通道",
+    "target": "#1"
+  },
+  {
+    "at": "2026-10-25T04:25:48.016+00:00",
+    "id": "f7caf749-2143-47a5-acf4-c7ab31098dbc",
+    "user": "admin",
+    "action": "print.reprint",
+    "detail": "waiting_device：等待 Chrome 藍牙列印",
+    "target": "#1"
+  },
+  {
     "at": "2026-10-17T03:46:06.127+00:00",
     "id": "e26e9c24-978a-4cd6-80ba-ea26dc1761a2",
     "user": "admin",
@@ -3480,20 +3720,52 @@
     "target": "肉絲炒飯"
   },
   {
+    "at": "2026-09-02T06:21:48.612+00:00",
+    "id": "8bce3436-0651-488f-986a-f2cacb0564d5",
+    "user": "admin",
+    "action": "menu.updated",
+    "detail": "狀態 hidden → available",
+    "target": "荷包蛋"
+  },
+  {
+    "at": "2026-11-09T16:25:07.532+00:00",
+    "id": "607f875c-9be9-488b-98d1-89c319679417",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#1"
+  },
+  {
+    "at": "2026-11-09T16:25:04.329+00:00",
+    "id": "4642204b-04b0-4de4-9360-1ea07a189368",
+    "user": "admin",
+    "action": "order.status_changed",
+    "detail": "狀態改為 已完成",
+    "target": "#1"
+  },
+  {
+    "at": "2026-09-09T02:12:52.861+00:00",
+    "id": "5793620f-8bd0-44e2-a437-fdae35e50f96",
+    "user": "admin",
+    "action": "menu.created",
+    "detail": "新增商品，售價 $99999",
+    "target": "派"
+  },
+  {
+    "at": "2026-09-04T07:07:20.489+00:00",
+    "id": "80d067f3-0389-40e0-a403-4bd3f42b5afd",
+    "user": "Chiu960111",
+    "action": "order.status_changed",
+    "detail": "狀態改為 製作中",
+    "target": "#2"
+  },
+  {
     "at": "2026-09-02T03:40:26.724+00:00",
     "id": "a6f03fd7-a1bc-4cc6-8be9-d0ab48191128",
     "user": "admin",
     "action": "settings.updated",
     "detail": "調整加購價格",
     "target": "門店設定"
-  },
-  {
-    "at": "2026-09-02T03:40:26.629+00:00",
-    "id": "ce00da0a-695f-4a0b-bbfe-6244fdecc7b2",
-    "user": "admin",
-    "action": "menu.updated",
-    "detail": "價格 $80 → $88",
-    "target": "蛋炒飯"
   },
   {
     "at": "2026-09-02T03:35:01.179+00:00",

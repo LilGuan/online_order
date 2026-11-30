@@ -10,6 +10,7 @@ const { spawn } = require('child_process');
 const { buildLargeReceipt } = require('./receipt-escpos');
 const { AdminSessionStore } = require('./admin-session-store');
 const { createWebhookHandler } = require('./line-onboarding');
+const { createMissingProfileRefresh } = require('./line-profile-refresh');
 const { v4: uuidv4 } = require('uuid');
 require('dotenv').config();
 const { hydrateStateFiles, queueStateSync } = require('./supabase-state');
@@ -54,6 +55,7 @@ app.post('/api/line/webhook', express.raw({ type: 'application/json', limit: '1m
     readCustomers, writeCustomers, upsertCustomerProfile,
     liffUrl: `https://liff.line.me/${LINE_LIFF_ID}`,
     baseUrl: process.env.PUBLIC_BASE_URL || process.env.TUNNEL_URL || 'https://order.chiufood.com',
+    getProfile: getLineCustomerProfile,
     reply: async (replyToken, messages) => {
         await axios.post('https://api.line.me/v2/bot/message/reply', { replyToken, messages }, {
             headers: { Authorization: `Bearer ${LINE_CHANNEL_ACCESS_TOKEN}` }, timeout: 10000
@@ -148,6 +150,15 @@ function readCustomers() {
 function writeCustomers(customers) {
     writeJsonFile(CUSTOMERS_FILE, customers);
 }
+
+async function getLineCustomerProfile(userId) {
+    const response = await axios.get(`https://api.line.me/v2/bot/profile/${encodeURIComponent(userId)}`, {
+        headers: { Authorization: `Bearer ${LINE_CHANNEL_ACCESS_TOKEN}` }, timeout: 10000
+    });
+    return response.data;
+}
+
+const refreshMissingLineNames = createMissingProfileRefresh({ readCustomers, writeCustomers, getProfile: getLineCustomerProfile });
 
 function decorateOrderCustomer(order, customers = readCustomers()) {
     return { ...order, ...customerStatsForOrder(order, customers) };
@@ -1658,7 +1669,8 @@ app.get('/api/orders', requireAdmin, (req, res) => {
     res.json({ orders: decorateOrdersCustomer(orders) });
 });
 
-app.get('/api/admin/customers', requireAdmin, (req, res) => {
+app.get('/api/admin/customers', requireAdmin, async (req, res) => {
+    await refreshMissingLineNames();
     const search = String(req.query.search || '').trim().toLowerCase();
     let customers = readCustomers().map(safeCustomer);
 
@@ -2750,6 +2762,7 @@ if (require.main === module) startServer();
 
 module.exports = {
     app,
+    refreshMissingLineNames,
     buildOrderFlexMessage,
     customerOrderView
 };

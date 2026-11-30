@@ -9,3 +9,9 @@ users.json
 order-counter.json
 print-queue.json
 customers.json
+.line-start-push-log.json
+.line-start-push-log.json.tmp
+.line-start-push.lock
+.line-start-broadcast.json
+.line-start-broadcast.json.tmp
+.line-start-broadcast.lock
