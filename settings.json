@@ -1,0 +1,43 @@
+{
+  "isOpen": true,
+  "storeName": "邱媽媽美食",
+  "phone": "033812828",
+  "address": "桃園市大園區皇家六街12號",
+  "businessHours": {
+    "lunch": {
+      "end": "13:30",
+      "start": "10:00",
+      "enabled": true
+    },
+    "dinner": {
+      "end": "19:30",
+      "start": "15:30",
+      "enabled": true
+    }
+  },
+  "prepTimeMinutes": 30,
+  "minOrderAmount": 90,
+  "allowReserveOrders": false,
+  "optionPrices": {
+    "large": 20,
+    "doubleEgg": 15,
+    "doubleShrimp": 40
+  },
+  "optionLabels": {
+    "large": "加大",
+    "doubleEgg": "雙蛋",
+    "doubleShrimp": "加蝦"
+  },
+  "lineNotifications": {
+    "enabled": true,
+    "autoDisableThreshold": 10
+  },
+  "alerts": {
+    "takeoverEnabled": true,
+    "soundRepeatSeconds": 3,
+    "pushRepeatEnabled": true,
+    "pushRepeatSeconds": 3,
+    "pushRepeatMaxMinutes": 10
+  },
+  "updatedAt": "2026-11-29T18:16:35.786Z"
+}
